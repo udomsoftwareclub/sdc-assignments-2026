@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Check in | UDOM-SDC Attendance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="back" href="dashboard.html" aria-label="Back to dashboard">&larr;</a>
+    <span class="brand">Check in</span>
+    <span></span>
+  </header>
+  <main>
+    <section class="card login-card">
+      <h1>Confirm check-in</h1>
+      <form action="dashboard.html">
+        <div>
+          <label for="meeting">Meeting</label>
+          <select id="meeting" name="meeting">
+            <option>JavaScript session, Lab 2, 14:00</option>
+          </select>
+        </div>
+        <div>
+          <label for="code">Meeting code</label>
+          <input id="code" name="code" type="text" placeholder="e.g. 4821" required>
+        </div>
+        <div class="actions">
+          <a class="btn" href="dashboard.html">Confirm check-in</a>
+          <a class="btn btn-outline" href="dashboard.html">Cancel</a>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>UDOM Software Development Club</p>
+  </footer>
+</body>
+</html>
