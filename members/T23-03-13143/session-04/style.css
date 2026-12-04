@@ -1,0 +1,212 @@
+/* Club colours: navy #1D2B4B, orange #E47D08 */
+/* Spacing uses the 8px scale: 8, 16, 24, 32 */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f5f7;
+  color: #1D2B4B;
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  max-width: 100%;
+}
+
+.header {
+  background: #1D2B4B;
+  color: #fff;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 20px;
+}
+
+.logo span {
+  color: #E47D08;
+}
+
+.nav-link {
+  display: inline-block;
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #fff;
+  border-radius: 8px;
+  padding: 8px 16px;
+}
+
+.container {
+  flex: 1;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+h3 {
+  font-size: 16px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #dde0e6;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+/* forms */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  border: 1px solid #aab0bd;
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin-bottom: 8px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* buttons - navy text because white on orange is hard to read */
+.btn {
+  display: block;
+  width: 100%;
+  font: inherit;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  background: #E47D08;
+  color: #1D2B4B;
+  border: 2px solid #E47D08;
+  border-radius: 8px;
+  padding: 8px 24px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: #1D2B4B;
+}
+
+.btn:hover,
+.nav-link:hover {
+  opacity: 0.85;
+}
+
+/* dashboard */
+.ticket {
+  background: #1D2B4B;
+  color: #fff;
+  border-color: #1D2B4B;
+  text-align: center;
+}
+
+.ticket-number {
+  font-size: 48px;
+  font-weight: bold;
+  color: #E47D08;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.row div {
+  flex: 1;
+}
+
+.small {
+  font-size: 12px;
+}
+
+.value {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.offices {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.office {
+  border-left: 8px solid #E47D08;
+}
+
+.footer {
+  text-align: center;
+  font-size: 14px;
+  padding: 16px;
+}
+
+/* tablets and laptops */
+@media (min-width: 768px) {
+  .header {
+    padding: 16px 32px;
+  }
+
+  .container {
+    max-width: 960px;
+    padding: 32px;
+    gap: 32px;
+  }
+
+  .narrow {
+    max-width: 480px;
+    padding: 32px 16px;
+  }
+
+  .offices {
+    flex-direction: row;
+  }
+
+  .office {
+    flex: 1;
+  }
+
+  .container > .btn {
+    width: 240px;
+    align-self: center;
+  }
+}
