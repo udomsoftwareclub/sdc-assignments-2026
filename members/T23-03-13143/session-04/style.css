@@ -1,5 +1,22 @@
 /* Club colours: navy #1D2B4B, orange #E47D08 */
+/* Dark theme with blue as the main action colour */
 /* Spacing uses the 8px scale: 8, 16, 24, 32 */
+
+:root {
+  --navy: #1D2B4B;
+  --orange: #E47D08;
+  --blue: #0066CC;
+  --blue-light: #3385D6;
+  --blue-card: #02569D;
+  --surface: #000000;
+  --elevated: #141414;
+  --text: #FFFFFF;
+  --muted: #A5A2B0;
+  --muted-dark: #6F6B7D;
+  --border: #DBDADE;
+  --shadow: 0 4px 18px rgba(0, 102, 204, 0.1);
+  --focus: 0 0 0 3px rgba(112, 102, 224, 0.5);
+}
 
 * {
   box-sizing: border-box;
@@ -8,10 +25,11 @@
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: #f4f5f7;
-  color: #1D2B4B;
-  line-height: 1.5;
+  font-family: "Ropa Sans", Arial, sans-serif;
+  font-size: 15px;
+  background: var(--surface);
+  color: var(--text);
+  line-height: 1.47;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -22,8 +40,8 @@ img {
 }
 
 .header {
-  background: #1D2B4B;
-  color: #fff;
+  background: var(--navy);
+  border-bottom: 2px solid var(--orange);
   padding: 16px;
   display: flex;
   justify-content: space-between;
@@ -32,20 +50,25 @@ img {
 }
 
 .logo {
-  font-size: 20px;
+  font-size: 22px;
 }
 
 .logo span {
-  color: #E47D08;
+  color: var(--orange);
 }
 
 .nav-link {
   display: inline-block;
-  color: #fff;
+  color: var(--text);
   text-decoration: none;
-  border: 1px solid #fff;
-  border-radius: 8px;
+  border: 1px solid var(--blue-light);
+  border-radius: 6px;
   padding: 8px 16px;
+  transition: background 0.15s ease-in-out;
+}
+
+.nav-link:hover {
+  background: var(--blue);
 }
 
 .container {
@@ -59,18 +82,27 @@ img {
 }
 
 h2 {
-  font-size: 24px;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.37;
   margin-bottom: 8px;
 }
 
 h3 {
-  font-size: 16px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.intro p,
+.office p {
+  color: var(--muted);
 }
 
 .card {
-  background: #fff;
-  border: 1px solid #dde0e6;
-  border-radius: 8px;
+  background: var(--elevated);
+  border: 1px solid var(--blue-card);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
   padding: 16px;
 }
 
@@ -81,66 +113,72 @@ h3 {
   gap: 8px;
 }
 
-label {
-  font-weight: bold;
-  font-size: 14px;
-}
-
 input,
 select,
 textarea {
   width: 100%;
   font: inherit;
-  color: inherit;
-  background: #fff;
-  border: 1px solid #aab0bd;
-  border-radius: 8px;
+  color: var(--navy);
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 6px;
   padding: 8px 16px;
   margin-bottom: 8px;
+}
+
+::placeholder {
+  color: var(--muted-dark);
 }
 
 textarea {
   resize: vertical;
 }
 
-/* buttons - navy text because white on orange is hard to read */
+/* buttons */
 .btn {
   display: block;
   width: 100%;
   font: inherit;
-  font-weight: bold;
   text-align: center;
   text-decoration: none;
-  background: #E47D08;
-  color: #1D2B4B;
-  border: 2px solid #E47D08;
-  border-radius: 8px;
+  background: var(--blue);
+  color: var(--text);
+  border: 1px solid var(--blue);
+  border-radius: 6px;
   padding: 8px 24px;
   cursor: pointer;
+  transition: transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 102, 204, 0.4);
 }
 
 .btn-outline {
   background: transparent;
-  border-color: #1D2B4B;
+  border-color: var(--blue-light);
 }
 
-.btn:hover,
-.nav-link:hover {
-  opacity: 0.85;
+.btn:focus-visible,
+.nav-link:focus-visible,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: var(--focus);
 }
 
 /* dashboard */
 .ticket {
-  background: #1D2B4B;
-  color: #fff;
-  border-color: #1D2B4B;
+  background: var(--blue-card);
+  border-top: 8px solid var(--orange);
   text-align: center;
 }
 
 .ticket-number {
   font-size: 48px;
   font-weight: bold;
-  color: #E47D08;
 }
 
 .row {
@@ -156,11 +194,11 @@ textarea {
 }
 
 .small {
-  font-size: 12px;
+  font-size: 15px;
 }
 
 .value {
-  font-size: 20px;
+  font-size: 22px;
   font-weight: bold;
 }
 
@@ -171,12 +209,12 @@ textarea {
 }
 
 .office {
-  border-left: 8px solid #E47D08;
+  border-left: 8px solid var(--orange);
 }
 
 .footer {
   text-align: center;
-  font-size: 14px;
+  color: var(--muted);
   padding: 16px;
 }
 
@@ -187,7 +225,7 @@ textarea {
   }
 
   .container {
-    max-width: 960px;
+    max-width: 1038px;
     padding: 32px;
     gap: 32px;
   }
@@ -208,5 +246,11 @@ textarea {
   .container > .btn {
     width: 240px;
     align-self: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
   }
 }
