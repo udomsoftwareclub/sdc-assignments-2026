@@ -1,21 +1,14 @@
-/* Club colours: navy #1D2B4B, orange #E47D08 */
-/* Dark theme with blue as the main action colour */
+/* UDOM colours only: blue, white and old gold */
+/* Navy #1D2B4B is the dark shade of blue */
 /* Spacing uses the 8px scale: 8, 16, 24, 32 */
 
 :root {
   --navy: #1D2B4B;
-  --orange: #E47D08;
   --blue: #0066CC;
-  --blue-light: #3385D6;
-  --blue-card: #02569D;
-  --surface: #000000;
-  --elevated: #141414;
-  --text: #FFFFFF;
-  --muted: #A5A2B0;
-  --muted-dark: #6F6B7D;
-  --border: #DBDADE;
-  --shadow: 0 4px 18px rgba(0, 102, 204, 0.1);
-  --focus: 0 0 0 3px rgba(112, 102, 224, 0.5);
+  --white: #FFFFFF;
+  --gold: #CFB53B;
+  --shadow: 0 4px 18px rgba(0, 102, 204, 0.15);
+  --focus: 0 0 0 3px #CFB53B;
 }
 
 * {
@@ -27,8 +20,8 @@
 body {
   font-family: "Ropa Sans", Arial, sans-serif;
   font-size: 15px;
-  background: var(--surface);
-  color: var(--text);
+  background: var(--white);
+  color: var(--navy);
   line-height: 1.47;
   min-height: 100vh;
   display: flex;
@@ -41,7 +34,8 @@ img {
 
 .header {
   background: var(--navy);
-  border-bottom: 2px solid var(--orange);
+  color: var(--white);
+  border-bottom: 8px solid var(--gold);
   padding: 16px;
   display: flex;
   justify-content: space-between;
@@ -54,14 +48,14 @@ img {
 }
 
 .logo span {
-  color: var(--orange);
+  color: var(--gold);
 }
 
 .nav-link {
   display: inline-block;
-  color: var(--text);
+  color: var(--white);
   text-decoration: none;
-  border: 1px solid var(--blue-light);
+  border: 1px solid var(--gold);
   border-radius: 6px;
   padding: 8px 16px;
   transition: background 0.15s ease-in-out;
@@ -95,12 +89,12 @@ h3 {
 
 .intro p,
 .office p {
-  color: var(--muted);
+  color: var(--blue);
 }
 
 .card {
-  background: var(--elevated);
-  border: 1px solid var(--blue-card);
+  background: var(--white);
+  border: 1px solid var(--blue);
   border-radius: 18px;
   box-shadow: var(--shadow);
   padding: 16px;
@@ -119,15 +113,15 @@ textarea {
   width: 100%;
   font: inherit;
   color: var(--navy);
-  background: #FFFFFF;
-  border: 1px solid var(--border);
+  background: var(--white);
+  border: 1px solid var(--blue);
   border-radius: 6px;
   padding: 8px 16px;
   margin-bottom: 8px;
 }
 
 ::placeholder {
-  color: var(--muted-dark);
+  color: var(--blue);
 }
 
 textarea {
@@ -142,7 +136,7 @@ textarea {
   text-align: center;
   text-decoration: none;
   background: var(--blue);
-  color: var(--text);
+  color: var(--white);
   border: 1px solid var(--blue);
   border-radius: 6px;
   padding: 8px 24px;
@@ -156,8 +150,8 @@ textarea {
 }
 
 .btn-outline {
-  background: transparent;
-  border-color: var(--blue-light);
+  background: var(--white);
+  color: var(--blue);
 }
 
 .btn:focus-visible,
@@ -171,12 +165,14 @@ textarea:focus {
 
 /* dashboard */
 .ticket {
-  background: var(--blue-card);
-  border-top: 8px solid var(--orange);
+  background: var(--navy);
+  color: var(--white);
+  border-top: 8px solid var(--gold);
   text-align: center;
 }
 
 .ticket-number {
+  color: var(--gold);
   font-size: 48px;
   font-weight: bold;
 }
@@ -209,12 +205,13 @@ textarea:focus {
 }
 
 .office {
-  border-left: 8px solid var(--orange);
+  border-left: 8px solid var(--gold);
 }
 
 .footer {
   text-align: center;
-  color: var(--muted);
+  background: var(--navy);
+  color: var(--white);
   padding: 16px;
 }
 
