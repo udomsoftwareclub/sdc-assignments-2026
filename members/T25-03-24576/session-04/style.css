@@ -1,0 +1,383 @@
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #000;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input {
+    font-family: inherit;
+}
+
+
+
+.login-page {
+    width: 100%;
+    max-width: 390px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 30px 22px;
+    background: #f8f8f8;
+}
+
+.logo {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.cap {
+    font-size: 55px;
+}
+
+.logo h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.logo p {
+    font-size: 16px;
+}
+
+.welcome {
+    text-align: center;
+    margin: 35px 0 18px;
+}
+
+.welcome h2 {
+    font-size: 22px;
+}
+
+.welcome p {
+    font-size: 16px;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.input-box span {
+    font-size: 22px;
+}
+
+.input-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 17px;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 15px;
+    background: #3434bd;
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.or {
+    text-align: center;
+    margin: 12px 0;
+}
+
+.create-account {
+    display: block;
+    background: white;
+    color: #3434bd;
+    text-align: center;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 21px;
+}
+
+
+.dashboard-page {
+    width: 100%;
+    max-width: 390px;
+    min-height: 100vh;
+    margin: auto;
+    background: white;
+    padding-bottom: 85px;
+}
+
+.dashboard-header {
+    background: #3434bd;
+    color: white;
+    height: 105px;
+    padding: 25px 15px;
+    border-radius: 0 0 18px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.dashboard-header h2 {
+    font-size: 21px;
+}
+
+.back {
+    font-size: 25px;
+}
+
+.profile {
+    background: #eee;
+    color: black;
+    border-radius: 50%;
+    padding: 8px;
+    font-weight: bold;
+}
+
+.greeting {
+    padding: 22px 12px 12px;
+}
+
+.greeting h1 {
+    font-size: 25px;
+}
+
+.greeting p {
+    font-size: 16px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #3434bd;
+    color: white;
+    margin: 5px 12px 15px;
+    padding: 12px;
+    border-radius: 15px;
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+    font-size: 16px;
+}
+
+.search-box input::placeholder {
+    color: white;
+}
+
+.available-clubs {
+    padding: 0 12px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 8px;
+}
+
+.section-heading h3 {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.section-heading a {
+    color: #3434bd;
+}
+
+.club-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: #3434bd;
+    color: white;
+    border-radius: 15px;
+    min-height: 80px;
+    margin-bottom: 14px;
+    overflow: hidden;
+}
+
+.club-image {
+    width: 45px;
+    min-height: 80px;
+    background: #6868c9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+.club-info {
+    padding: 8px;
+}
+
+.club-info h2 {
+    font-size: 19px;
+}
+
+.club-info p {
+    font-size: 15px;
+    margin-top: 3px;
+}
+
+.club-link {
+    position: absolute;
+    inset: 0;
+}
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    max-width: 390px;
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 5px;
+    box-shadow: 0 -2px 8px #ddd;
+}
+
+.bottom-nav a {
+    text-align: center;
+    font-size: 12px;
+    color: #3434bd;
+}
+
+
+.club-details {
+    width: 100%;
+    max-width: 390px;
+    min-height: 100vh;
+    margin: auto;
+    background: white;
+}
+
+.club-banner {
+    background: #3434bd;
+    color: white;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.club-banner h2 {
+    font-size: 22px;
+    padding-bottom: 10px;
+}
+
+.banner-image {
+    height: 100px;
+    background: linear-gradient(135deg, #3434bd, #8c39bd, #111c65);
+}
+
+.club-content {
+    position: relative;
+    background: white;
+    margin-top: -10px;
+    border-radius: 20px 20px 0 0;
+    padding: 25px 12px;
+}
+
+.member-welcome {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.member-welcome h1 {
+    font-size: 22px;
+}
+
+.member-welcome p {
+    font-size: 15px;
+}
+
+.club-tabs {
+    display: flex;
+    justify-content: space-around;
+    gap: 8px;
+    background: #f5f5f5;
+    padding: 13px 5px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.club-tabs a {
+    font-size: 13px;
+}
+
+.club-tabs a:first-child {
+    color: #3434bd;
+    text-decoration: underline;
+}
+
+.announcement-section h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.announcement-card {
+    background: #f7f5ef;
+    border-radius: 15px;
+    padding: 12px;
+    margin-bottom: 25px;
+}
+
+.announcement-card h4 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.announcement-card p {
+    font-size: 15px;
+    margin-top: 3px;
+}
+
+.resources-btn {
+    display: block;
+    text-align: center;
+    background: #3434bd;
+    color: white;
+    border-radius: 15px;
+    padding: 12px;
+    font-size: 22px;
+    margin: 20px 5px;
+}
+
+.logout-btn {
+    display: inline-block;
+    background: #c52d2d;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 15px;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+
+
+
+    .login-page,
+    .dashboard-page,
+    .club-details {
+        margin: 20px auto;
+        border-radius: 15px;
+         box-shadow: 0 3px 15px #ddd;
+    }
+
