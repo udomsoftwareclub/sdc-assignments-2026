@@ -148,32 +148,32 @@ body {
     margin-bottom: 10px;
 }
 
-/* New Dropdown Menu Styles */
-.meal-dropdown-container {
+.meal-list {
     background-color: #e5e7eb;
     border-radius: 8px;
-    padding: 15px 10px;
+    padding: 10px;
     margin-bottom: 20px;
 }
 
-.meal-select {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+.meal-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 5px;
+    border-bottom: 1px solid #ccc;
     font-size: 14px;
-    font-weight: bold;
     color: #444;
-    background-color: white;
-    cursor: pointer;
-    outline: none;
+    font-weight: bold;
 }
 
-.meal-select:focus {
-    border-color: #e67e22;
+.meal-item:last-child {
+    border-bottom: none;
 }
 
-/* Inputs */
+.price {
+    color: #27ae60;
+    font-weight: bold;
+}
+
 .input-row {
     display: flex;
     gap: 10px;
