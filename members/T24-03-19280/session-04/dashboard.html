@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Food Point</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container dashboard-container">
+        <div class="header">
+            
+            <img src="food-point.png" alt="Food">
+            <h2>Food Point & Delivery</h2>
+        </div>
+
+        <h3>What would like to eat today?</h3>
+        <p class="dashboard-subtitle">Choose your favourite meal from our menu.</p>
+        
+        <p class="available-title">Available Meals</p>
+        
+        <div class="meal-dropdown-container">
+            <select class="meal-select">
+                <option value="" disabled selected>-- Select a meal --</option>
+                <option value="chips-mayai">Chips Mayai - TZS 3000/=</option>
+                <option value="ugali-samaki">Ugali Samaki - TZS 2000/=</option>
+                <option value="wali-nyama">Wali nyama - TZS 2500/=</option>
+                <option value="other">e.t.c</option>
+            </select>
+        </div>
+
+        <div class="input-row">
+            <div class="input-group">
+                <label>Quantity</label>
+                <input type="text" placeholder="Enter quantity">
+            </div>
+            <div class="input-group">
+                <label>Room Number</label>
+                <input type="text" placeholder="e.g 3A-F22">
+            </div>
+        </div>
+
+        <a href="order-confirmation.html" class="btn">Place Order</a>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,272 @@
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Button Style (used on all pages) */
+.btn {
+    background-color: #e67e22;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.btn:hover {
+    background-color: #d35400;
+}
+
+/* =========================================
+   LOGIN PAGE SPECIFIC STYLES
+   ========================================= */
+.login-container {
+    text-align: center;
+}
+
+.hero-image {
+    width: 150px;
+    margin-bottom: 10px;
+}
+
+.login-container h2 {
+    color: #2c3e50;
+    margin: 5px 0;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.small-subtitle {
+    font-size: 12px; 
+    margin-bottom: 20px;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-size: 13px;
+    color: #2c3e50;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.login-btn {
+    margin-top: 10px;
+}
+
+.signup-link {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #666;
+}
+
+.signup-link a {
+    color: #e74c3c;
+    text-decoration: none;
+}
+
+.divider {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 20px 0 10px 0;
+}
+
+/* =========================================
+   DASHBOARD PAGE SPECIFIC STYLES
+   ========================================= */
+.header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.header img {
+    width: 50px;
+    margin-right: 10px;
+}
+
+.header h2 {
+    color: #2c3e50;
+    margin: 0;
+    font-size: 18px;
+}
+
+.dashboard-container h3 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.dashboard-subtitle {
+    color: #666;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.available-title {
+    font-size: 14px; 
+    font-weight: bold; 
+    color: #2c3e50; 
+    margin-bottom: 10px;
+}
+
+/* New Dropdown Menu Styles */
+.meal-dropdown-container {
+    background-color: #e5e7eb;
+    border-radius: 8px;
+    padding: 15px 10px;
+    margin-bottom: 20px;
+}
+
+.meal-select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #444;
+    background-color: white;
+    cursor: pointer;
+    outline: none;
+}
+
+.meal-select:focus {
+    border-color: #e67e22;
+}
+
+/* Inputs */
+.input-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    flex: 1;
+}
+
+.input-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 12px;
+}
+
+/* =========================================
+   CONFIRMATION PAGE SPECIFIC STYLES
+   ========================================= */
+.confirmation-container {
+    text-align: center;
+}
+
+.confirmation-container .header {
+    text-align: left;
+}
+
+.success-text {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.success-text strong {
+    color: #2c3e50;
+}
+
+.tick-icon {
+    width: 60px;
+    margin-bottom: 20px;
+}
+
+.summary-title {
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.summary-box {
+    background-color: #e5e7eb;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    font-size: 14px;
+    color: #444;
+    border-bottom: 1px solid #ccc;
+    font-weight: bold;
+}
+
+.summary-row:last-child {
+    border-bottom: none;
+}
+
+.status-green {
+    color: #27ae60;
+}
+
+.back-btn {
+    margin-bottom: 30px;
+}
+
+.footer-text {
+    font-family: "Brush Script MT", cursive;
+    font-size: 20px;
+    color: #e67e22;
+    margin-top: 20px;
+}
