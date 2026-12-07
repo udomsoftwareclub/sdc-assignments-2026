@@ -1,0 +1,133 @@
+
+/* General settings */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5f7;
+    color: #1D2B4B;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #1D2B4B;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Main containers */
+.login-container,
+.dashboard-container,
+.action-container {
+    width: 90%;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 24px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+/* Headings */
+h2 {
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+/* Forms */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Buttons */
+button,
+.action-button {
+    background-color: #E47D08;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+button:hover,
+.action-button:hover {
+    background-color: #c96b05;
+}
+
+/* Dashboard schedule cards */
+.schedule-section {
+    margin-top: 30px;
+}
+
+.schedule-card {
+    background-color: #f4f5f7;
+    border-left: 5px solid #E47D08;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 5px;
+}
+
+.action-section {
+    margin-top: 30px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #555;
+}
+
+/* Tablet and laptop screens */
+@media (min-width: 768px) {
+    .login-container,
+    .dashboard-container,
+    .action-container {
+        padding: 32px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
