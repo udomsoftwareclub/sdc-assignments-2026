@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Lecture Change</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>UDOM Class Schedule</h1>
+        <nav>
+            <a href="dashboard.html">Back to Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="action-container">
+
+        <h2>Report Lecture Change</h2>
+        <p>Fill in the details of the lecture schedule change.</p>
+
+        <form action="dashboard.html">
+
+            <label for="course">Course Name</label>
+            <input type="text" id="course" placeholder="Enter course name" required>
+
+            <label for="change">Type of Change</label>
+            <select id="change" required>
+                <option value="">Select change type</option>
+                <option value="postponed">Postponed</option>
+                <option value="cancelled">Cancelled</option>
+                <option value="rescheduled">Rescheduled</option>
+            </select>
+
+            <label for="date">New Lecture Date</label>
+            <input type="date" id="date">
+
+            <label for="time">New Lecture Time</label>
+            <input type="time" id="time">
+
+            <label for="reason">Reason for Change</label>
+            <textarea id="reason" rows="4" placeholder="Enter reason for the change" required></textarea>
+
+            <button type="submit">Submit Report</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>University of Dodoma</p>
+    </footer>
+
+</body>
+</html>
