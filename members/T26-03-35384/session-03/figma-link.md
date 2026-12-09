@@ -1,18 +1,23 @@
-# Session 03 — Figma prototype
+# Session 03 — Figma prototype handoff
 
-**Status: Figma link and PNG exports are not yet available.** I don't have access to create or publish a Figma file from this session, so no Figma URL is claimed here. The three grayscale mobile-screen layouts are provided as SVG source files in this folder and can be imported into Figma as a starting point.
+**Figma prototype URL:** Not available. I cannot create or publish a Figma file, change its sharing settings, or export binary PNGs from this session, so I have not claimed a Figma link or PNG exports.
 
-## Required Figma file
+The grayscale mobile screens are included here as SVGs, which can be imported into Figma and exported as PNG:
 
-Create a Figma design file named **UDOM-SDC - T25-03-12345**. Import `01-login.svg`, `02-dashboard.svg`, and `03-reserve-seat.svg` from this folder, then place the frames side by side.
+- `01-login.svg` — Login / landing
+- `02-dashboard.svg` — Lab availability dashboard
+- `03-reserve-seat.svg` — Reserve a computer lab
 
-## Suggested prototype flow
+## Figma setup
 
-The referenced navigation map was not included in the request, so use this sensible campus lab-booking flow unless your course brief specifies otherwise:
+Create a Figma design file named **UDOM-SDC - T26-03-35384**, import the three SVGs, and position the frames side by side. The screens use a grayscale palette, clear heading/body hierarchy, readable contrast, and a consistent 8 px-based spacing rhythm.
 
-- Login / Explore as a guest → Dashboard
-- Dashboard lab cards / Find a computer → Reserve a seat
-- Reserve a seat / Confirm booking → Dashboard
-- Back to labs → Dashboard
+## Prototype navigation
 
-Set each interaction to **On click → Navigate to**, make Login the starting frame, test with Present, and set sharing to **Anyone with the link can view**. Export all three frames as PNGs into this folder, then replace the status above with the published Figma URL.
+The project brief's user flow suggests this navigation:
+
+- Login — **Sign in** or **Explore as a guest** → Dashboard
+- Dashboard — **Main Library**, **ICT Building**, and **Find a computer** → Reserve a seat
+- Reserve a seat — **Back to labs** → Dashboard; **Confirm booking** → Dashboard
+
+For each visible control intended to navigate, set **On click → Navigate to** the listed destination. Make Login the starting frame, test the links in Present, set sharing to **Anyone with the link can view**, then export each of the three frames as PNG into this folder. Replace the status at the top with the published prototype URL once it exists.
