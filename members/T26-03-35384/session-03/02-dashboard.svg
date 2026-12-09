@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#F4F4F2"/><rect width="390" height="12" fill="#20211F"/>
+  <text x="24" y="52" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#292A28">UDOM<tspan fill="#777873"> / SDC</tspan></text>
+  <circle cx="344" cy="43" r="20" fill="#E2E2DE"/><text x="344" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#41423F">A</text>
+  <text x="24" y="111" font-family="Arial,sans-serif" font-size="14" fill="#777873">MONDAY, 12 MAY 2026</text>
+  <text x="24" y="150" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#292A28">Good morning, Asha</text>
+  <text x="24" y="178" font-family="Arial,sans-serif" font-size="15" fill="#6F706B">Your next study session starts here.</text>
+  <rect x="24" y="208" width="342" height="176" rx="20" fill="#292A28"/>
+  <text x="46" y="244" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#C5C6C1">YOUR NEXT BOOKING</text>
+  <text x="46" y="282" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Computer Lab 2</text>
+  <text x="46" y="309" font-family="Arial,sans-serif" font-size="15" fill="#D0D0CC">Today · 10:00 – 12:00</text>
+  <rect x="46" y="330" width="111" height="32" rx="16" fill="#555652"/><circle cx="62" cy="346" r="4" fill="#E6E6E2"/>
+  <text x="74" y="351" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">CONFIRMED</text>
+  <text x="24" y="432" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#292A28">Find a computer</text>
+  <text x="24" y="458" font-family="Arial,sans-serif" font-size="14" fill="#777873">Choose a lab and reserve a seat.</text>
+  <rect x="24" y="478" width="342" height="86" rx="16" fill="#FFFFFF" stroke="#D7D8D3" stroke-width="1.5"/>
+  <rect x="40" y="495" width="52" height="52" rx="12" fill="#E9E9E5"/><text x="66" y="528" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#41423F">⌘</text>
+  <text x="108" y="511" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#292A28">Main Library</text>
+  <text x="108" y="536" font-family="Arial,sans-serif" font-size="13" fill="#777873">12 seats available</text>
+  <text x="346" y="529" text-anchor="end" font-family="Arial,sans-serif" font-size="20" fill="#555652">›</text>
+  <rect x="24" y="578" width="342" height="86" rx="16" fill="#FFFFFF" stroke="#D7D8D3" stroke-width="1.5"/>
+  <rect x="40" y="595" width="52" height="52" rx="12" fill="#E9E9E5"/><text x="66" y="628" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#41423F">⌘</text>
+  <text x="108" y="611" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#292A28">ICT Building</text>
+  <text x="108" y="636" font-family="Arial,sans-serif" font-size="13" fill="#777873">8 seats available</text>
+  <text x="346" y="629" text-anchor="end" font-family="Arial,sans-serif" font-size="20" fill="#555652">›</text>
+  <rect x="0" y="726" width="390" height="118" fill="#FFFFFF" stroke="#E1E1DD"/>
+  <text x="79" y="765" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#292A28">⌂  Home</text>
+  <text x="195" y="765" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#777873">▤  Bookings</text>
+  <text x="311" y="765" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#777873">◉  Profile</text>
+  <rect x="24" y="686" width="342" height="2" rx="1" fill="#E1E1DD"/>
+</svg>
