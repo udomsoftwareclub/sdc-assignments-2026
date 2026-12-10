@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoleniUDOM - Login</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ropa+Sans&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">Foleni<span>UDOM</span></h1>
+  </header>
+
+  <main class="container narrow">
+    <section class="intro">
+      <h2>Skip the long wait</h2>
+      <p>Join an office queue from your phone and see when your turn is near.</p>
+    </section>
+
+    <!-- No backend yet, so the form only opens the dashboard -->
+    <form class="card form" action="dashboard.html">
+      <label for="regno">Registration number</label>
+      <input type="text" id="regno" placeholder="T23-03-12345" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" required>
+
+      <button type="submit" class="btn">Log in</button>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>University of Dodoma</p>
+  </footer>
+</body>
+</html>

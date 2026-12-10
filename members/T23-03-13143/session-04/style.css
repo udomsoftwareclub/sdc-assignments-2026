@@ -1,0 +1,253 @@
+/* UDOM colours only: blue, white and old gold */
+/* Navy #1D2B4B is the dark shade of blue */
+/* Spacing uses the 8px scale: 8, 16, 24, 32 */
+
+:root {
+  --navy: #1D2B4B;
+  --blue: #0066CC;
+  --white: #FFFFFF;
+  --gold: #CFB53B;
+  --shadow: 0 4px 18px rgba(0, 102, 204, 0.15);
+  --focus: 0 0 0 3px #CFB53B;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Ropa Sans", Arial, sans-serif;
+  font-size: 15px;
+  background: var(--white);
+  color: var(--navy);
+  line-height: 1.47;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  max-width: 100%;
+}
+
+.header {
+  background: var(--navy);
+  color: var(--white);
+  border-bottom: 8px solid var(--gold);
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 22px;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.nav-link {
+  display: inline-block;
+  color: var(--white);
+  text-decoration: none;
+  border: 1px solid var(--gold);
+  border-radius: 6px;
+  padding: 8px 16px;
+  transition: background 0.15s ease-in-out;
+}
+
+.nav-link:hover {
+  background: var(--blue);
+}
+
+.container {
+  flex: 1;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.37;
+  margin-bottom: 8px;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.intro p,
+.office p {
+  color: var(--blue);
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--blue);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 16px;
+}
+
+/* forms */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--navy);
+  background: var(--white);
+  border: 1px solid var(--blue);
+  border-radius: 6px;
+  padding: 8px 16px;
+  margin-bottom: 8px;
+}
+
+::placeholder {
+  color: var(--blue);
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* buttons */
+.btn {
+  display: block;
+  width: 100%;
+  font: inherit;
+  text-align: center;
+  text-decoration: none;
+  background: var(--blue);
+  color: var(--white);
+  border: 1px solid var(--blue);
+  border-radius: 6px;
+  padding: 8px 24px;
+  cursor: pointer;
+  transition: transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 102, 204, 0.4);
+}
+
+.btn-outline {
+  background: var(--white);
+  color: var(--blue);
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+/* dashboard */
+.ticket {
+  background: var(--navy);
+  color: var(--white);
+  border-top: 8px solid var(--gold);
+  text-align: center;
+}
+
+.ticket-number {
+  color: var(--gold);
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.row div {
+  flex: 1;
+}
+
+.small {
+  font-size: 15px;
+}
+
+.value {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.offices {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.office {
+  border-left: 8px solid var(--gold);
+}
+
+.footer {
+  text-align: center;
+  background: var(--navy);
+  color: var(--white);
+  padding: 16px;
+}
+
+/* tablets and laptops */
+@media (min-width: 768px) {
+  .header {
+    padding: 16px 32px;
+  }
+
+  .container {
+    max-width: 1038px;
+    padding: 32px;
+    gap: 32px;
+  }
+
+  .narrow {
+    max-width: 480px;
+    padding: 32px 16px;
+  }
+
+  .offices {
+    flex-direction: row;
+  }
+
+  .office {
+    flex: 1;
+  }
+
+  .container > .btn {
+    width: 240px;
+    align-self: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

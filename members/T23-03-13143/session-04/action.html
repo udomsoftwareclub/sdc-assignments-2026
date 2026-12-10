@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoleniUDOM - Join a queue</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ropa+Sans&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">Foleni<span>UDOM</span></h1>
+    <nav>
+      <a href="dashboard.html" class="nav-link">&larr; Back</a>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <section class="intro">
+      <h2>Join a queue</h2>
+      <p>Choose where you want to be served.</p>
+    </section>
+
+    <form class="card form" action="dashboard.html">
+      <label for="office">Office</label>
+      <select id="office" required>
+        <option value="">Select an office</option>
+        <option>Loans Office</option>
+        <option>Admissions</option>
+        <option>Accounts Office</option>
+      </select>
+
+      <label for="service">Service</label>
+      <select id="service" required>
+        <option value="">Select a service</option>
+        <option>Submit a document</option>
+        <option>Collect a document</option>
+        <option>Ask about a problem</option>
+      </select>
+
+      <label for="note">Short note (optional)</label>
+      <textarea id="note" rows="3" placeholder="e.g. My name is missing on the list"></textarea>
+
+      <button type="submit" class="btn">Join queue</button>
+      <a href="dashboard.html" class="btn btn-outline">Cancel</a>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>University of Dodoma</p>
+  </footer>
+</body>
+</html>
