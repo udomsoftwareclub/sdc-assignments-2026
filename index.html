@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="vieport"
+content="width=device-width,initial-scale=1.0">
+<title>StudyFlow Login</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+body {
+    font-family: Arisl, san-serif;
+    background: white;
+    color: #111;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; 
+}
+
+header {
+    height: 100px;
+    background: black;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 30px;
+}
+
+.back {
+    background: #0879bd;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.login {
+    width: 100%;
+    max-width: 460px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+subtitle {
+    text-align: center;
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 45px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    height: 50px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    margin-bottom: 22px;
+    font-size: 14px;
+}
+
+.forgot {
+    text-align: right;
+    margin-top: -10px;
+    margin-bottom: 22px;
+}
+
+a {
+    color: #222;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.or {
+    text-align: center;
+    margin: 22px;
+}
+
+.google {
+    width: 100%;
+    height: 49px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.google span {
+    color: #4285f4;
+    font-weight: bold;
+    font-size: 21px;
+}
+
+.signup {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+}
+
+#message {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+@media(max-width: 500px) {
+    header { height: 75px; }
+    h1 { font-size: 26px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<button class="back"
+onclick="history.back()"></button>
+</header>
+
+<main>
+<section class="login">
+
+<h1>Welcom Back!</h1>
+
+<p class="subatitle">Sign in to manage your task and stay organised</p>
+<form id="loginForm">
+
+<label>Email</label>
+<input type="email" id="email"
+placeholder="Enter your email address"
+required>
+
+<label>Password</label>
+<input type="password" id="password"
+placeholder="Enter your password"
+required>
+
+<div class="forgot">
+<a href="#" id="forgot">Forgot Password?</a>
+</div>
+
+<button class="Login-btn"
+type="submit">Login</button>
+
+</form>
+
+<p class="or">Or</p>
+
+<button class="google" id="google">
+<span>G</span> Continue with google
+</button>
+
+<p class="signup">
+Don't have an acccount?
+<a href="#" id="signup"><b>Sign up</b></a>
+</p>
+
+<p id="message"></p>
+
+</section>
+<main>
+
+<footer>
+@2026 StudyFlow.All rights reserved.
+</footer>
+
+<script>
+const form = document.getElementById("loginForm");
+const message = document.getElementsById("message"); 
+
+form.addEventListener("submit", fuction(event)) {
+    event.presentDefault();
+    message.textContent = "Login form submitted successfully! Demo only.";
+};
+
+document.getElwmentById("forgot").pnclick = fuction(event) {
+    event.presentDefault();
+    message.textcontet = "Password reset is not connected yet.";
+};
+
+document.getElementById(google).onclick = fuction() {
+    message.textContent = "Google authentication is not connected yet.";
+};
+
+document.getElementById("Signop").onclick = function(event) {
+    event.preventDefault();
+    message.textContent = "Sign up page is not connected yet.";
+};
+</script>
+
+<body>
+</html>
