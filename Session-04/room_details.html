@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Room Details | Lecture Venue Finder</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link
+    href="https://googleapis.com"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cloudflare.com"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="room_details.css" />
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-badge">
+          <i class="fa-regular fa-building"></i>
+        </div>
+        <div>
+          <h2>UNIVERSITY OF DODOMA</h2>
+          <p>Lecture Venue Finder</p>
+        </div>
+      </div>
+
+      <nav class="navigation">
+        <a href="dashboard.html" class="nav-link">
+          <i class="fa-solid fa-table-columns"></i>
+          <span>Dashboard</span>
+        </a>
+        <a href="index.html" class="nav-link logout">
+          <i class="fa-solid fa-right-from-bracket"></i>
+          <span>Logout</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Centered Room Details Card -->
+  <main class="action-container">
+    <div class="room-card">
+
+      <!-- Dark Slate Card Header -->
+      <section class="room-heading">
+        <div class="heading-top">
+          <span class="college-tag">
+            <i class="fa-solid fa-location-dot"></i>
+            College of Informatics and Virtual Education (CIVE)
+          </span>
+          <div class="room-status">
+            <span class="status available">
+              <i class="fa-solid fa-circle-check"></i>
+              STATUS: AVAILABLE
+            </span>
+          </div>
+        </div>
+        <h1>LRB: 106</h1>
+      </section>
+
+      <!-- White Details Body -->
+      <div class="card-body">
+        <section class="room-details">
+          <article class="details-card">
+            <div class="detail-item">
+              <div class="detail-icon">
+                <i class="fa-solid fa-layer-group"></i>
+              </div>
+              <div>
+                <span class="detail-label">BUILDING</span>
+                <p>LRB 1st FLOOR</p>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <div class="detail-icon">
+                <i class="fa-solid fa-users"></i>
+              </div>
+              <div>
+                <span class="detail-label">CAPACITY</span>
+                <p>700 seats</p>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <div class="detail-icon">
+                <i class="fa-solid fa-chalkboard-user"></i>
+              </div>
+              <div>
+                <span class="detail-label">FACILITIES</span>
+                <p>Projector, whiteboard</p>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <div class="detail-icon">
+                <i class="fa-solid fa-door-open"></i>
+              </div>
+              <div>
+                <span class="detail-label">CURRENT USE</span>
+                <p>Free</p>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="action-buttons">
+          <a href="dashboard.html" class="btn">
+            <i class="fa-solid fa-calendar-check"></i>
+            <span>Request Booking</span>
+          </a>
+
+          <a href="dashboard.html" class="btn btn-secondary">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Back to Search</span>
+          </a>
+        </section>
+
+        <p class="notice">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>Room status is managed and updated by campus security.</span>
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Bottom Page Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>UDOM</strong> <span>/ University of Dodoma | CIVE</span></p>
+      <p>Lecture Venue Finder</p>
+    </div>
+  </footer>
+
+</body>
+</html>

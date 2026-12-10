@@ -1,0 +1,237 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+  background-color: #f8fafc;
+  
+  background-position: center center;
+  color: #0f172a;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between
+ 
+}
+
+
+/* Main Wrapper */
+.page-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Card Container */
+.login-card {
+  width: 100%;
+  max-width: 492px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow:
+    0 20px 40px -15px rgba(15, 23, 42, 0.1),
+    0 4px 12px -2px rgba(15, 23, 42, 0.05);
+  overflow: hidden;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+/* Card Top Header */
+.card-header {
+  background-color: #323e4c;
+  color: #ffffff;
+  padding: 26px 32px 28px;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.header-content {
+  position: relative;
+  z-index: 2;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.brand-badge {
+  width: 28px;
+  height: 28px;
+  background-color: #f97316;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.university-name {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #e2e8f0;
+  text-transform: uppercase;
+}
+
+.app-title {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+
+/* Card Form Body */
+.card-body {
+  padding: 28px 32px 34px;
+}
+
+.form-heading {
+  font-size: 19px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 18px;
+  letter-spacing: -0.01em;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon-left {
+  position: absolute;
+  left: 13px;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.input-wrapper input {
+  width: 100%;
+  height: 40px;
+  padding: 0 38px 0 38px;
+  font-family: inherit;
+  font-size: 12.5px;
+  color: #0f172a;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.input-wrapper input::placeholder {
+  color: #94a3b8;
+}
+
+.input-wrapper input:focus {
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+}
+
+.toggle-password {
+  position: absolute;
+  right: 11px;
+  background: none;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+}
+
+.toggle-password:hover {
+  color: #334155;
+}
+
+/* Primary Orange Submit Button */
+.btn-submit {
+  margin-top: 6px;
+  width: 100%;
+  height: 42px;
+  background-color: #f97316;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn-submit:hover {
+  background-color: #ea580c;
+}
+
+.btn-submit:active {
+  transform: scale(0.995);
+}
+
+/* Bottom Footer */
+.page-footer {
+  width: 100%;
+  padding: 14px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #64748b;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-left strong {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+@media (max-width: 520px) {
+  .card-header,
+  .card-body {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  .page-footer {
+    padding: 14px 20px;
+  }
+}

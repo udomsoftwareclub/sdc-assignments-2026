@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lecture Venue Finder - University of Dodoma</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link
+    href="https://googleapis.com"
+    rel="stylesheet"
+  />
+  
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Main Centered Login Card -->
+  <main class="page-wrapper">
+    <section class="login-card">
+      <!-- Top Dark Slate Header -->
+      <header class="card-header">
+        <div class="header-content">
+          <div class="brand-row">
+            <div class="brand-badge">
+              <i class="fa-regular fa-building" style="color: #1e293b; font-size: 14px;"></i>
+            </div>
+            <span class="university-name">UNIVERSITY OF DODOMA</span>
+          </div>
+
+          <h1 class="app-title">Lecture Venue Finder</h1>
+          <p class="app-subtitle">Find a free room, fast.</p>
+        </div>
+      </header>
+
+      <!-- White Form Body -->
+      <div class="card-body">
+        <h2 class="form-heading">Log in</h2>
+
+        <form action="#" method="POST" class="login-form">
+          <div class="form-group">
+            <label for="identifier">Email/Registration Number</label>
+            <div class="input-wrapper">
+              <span class="input-icon-left">
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+              <input type="text" id="identifier"  name="identifier"  placeholder="Enter email or registration number"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <div class="input-wrapper">
+              <span class="input-icon-left">
+                <i class="fa-solid fa-lock"></i>
+              </span>
+              <input type="password"
+                id="password"
+                name="password"
+                placeholder="Enter password"
+                required
+              />
+              <button
+                type="button"
+                class="toggle-password"
+                aria-label="Toggle password visibility"
+                onclick="const p = document.getElementById('password'); const icon = this.querySelector('i'); if (p.type === 'password') { p.type = 'text'; icon.classList.replace('fa-eye', 'fa-eye-slash'); } else { p.type = 'password'; icon.classList.replace('fa-eye-slash', 'fa-eye'); }"
+              >
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-submit">
+            <span>Log In</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom Page Footer -->
+  <footer class="page-footer">
+    <div class="footer-left">
+      <strong>UDOM</strong> <span>/ University of Dodoma</span>
+    </div>
+    <div class="footer-right">
+      Lecture Venue Finder
+    </div>
+  </footer>
+</body>
+</html>
