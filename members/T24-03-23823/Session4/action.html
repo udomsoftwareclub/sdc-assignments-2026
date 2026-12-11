@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Report item — Lost & Found</title>
+</head>
+<body>
+  <header class="site-header">
+    <a href="dashboard.html" class="back">← Back</a>
+    <h1>Report item</h1>
+  </header>
+  <main class="container">
+    <form class="card">
+      <label>Item name <input type="text" required></label>
+      <label>Category
+        <select>
+          <option>Phone</option><option>ID card</option>
+          <option>Laptop</option><option>Keys</option><option>Other</option>
+        </select>
+      </label>
+      <label>Location <input type="text" required></label>
+      <label>Date <input type="date" required></label>
+      <label>Photo <input type="file" accept="image/*"></label>
+      <label>Contact <input type="tel" required></label>
+      <div class="row">
+        <a class="btn" href="dashboard.html">Submit</a>
+        <a class="btn btn-outline" href="dashboard.html">Cancel</a>
+      </div>
+    </form>
+  </main>
+  <footer class="site-footer"><p>UDOM&copy; 2026. All rights  reserved</p></footer>
+</body>
+</html>
