@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#F4F4F2"/>
+  <rect x="0" y="0" width="390" height="12" fill="#20211F"/>
+  <text x="28" y="54" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#262724">UDOM<tspan fill="#777873"> / SDC</tspan></text>
+  <rect x="28" y="92" width="334" height="270" rx="24" fill="#292A28"/>
+  <circle cx="313" cy="145" r="29" fill="#41423F"/><circle cx="313" cy="145" r="14" fill="#D8D8D4"/>
+  <text x="52" y="150" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#C5C6C1">CAMPUS LABS</text>
+  <text x="52" y="204" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">Find your</text>
+  <text x="52" y="245" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">focus.</text>
+  <text x="52" y="286" font-family="Arial,sans-serif" font-size="15" fill="#D0D0CC">A computer seat, ready when</text>
+  <text x="52" y="308" font-family="Arial,sans-serif" font-size="15" fill="#D0D0CC">you are. Book a campus lab.</text>
+  <rect x="52" y="326" width="154" height="2" fill="#8D8E89"/>
+  <text x="28" y="415" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#292A28">Welcome back</text>
+  <text x="28" y="443" font-family="Arial,sans-serif" font-size="15" fill="#6F706B">Sign in to manage your lab time.</text>
+  <text x="28" y="492" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#41423F">STUDENT EMAIL</text>
+  <rect x="28" y="505" width="334" height="54" rx="12" fill="#FFFFFF" stroke="#D7D8D3" stroke-width="1.5"/>
+  <text x="46" y="539" font-family="Arial,sans-serif" font-size="15" fill="#8A8B86">name@udom.ac.tz</text>
+  <text x="28" y="594" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#41423F">PASSWORD</text>
+  <rect x="28" y="607" width="334" height="54" rx="12" fill="#FFFFFF" stroke="#D7D8D3" stroke-width="1.5"/>
+  <text x="46" y="641" font-family="Arial,sans-serif" font-size="18" letter-spacing="4" fill="#777873">••••••••</text>
+  <text x="362" y="686" text-anchor="end" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#555652">Forgot password?</text>
+  <rect x="28" y="711" width="334" height="58" rx="14" fill="#292A28"/>
+  <text x="195" y="747" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Sign in  →</text>
+  <text x="195" y="808" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#777873">New here? <tspan font-weight="700" fill="#292A28">Explore as a guest</tspan></text>
+</svg>

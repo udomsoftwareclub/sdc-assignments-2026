@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#F4F4F2"/><rect width="390" height="12" fill="#20211F"/>
+  <text x="24" y="52" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#555652">‹  BACK TO LABS</text>
+  <text x="24" y="110" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#292A28">Reserve a seat</text>
+  <text x="24" y="139" font-family="Arial,sans-serif" font-size="15" fill="#777873">Main Library · Computer Lab 2</text>
+  <rect x="24" y="168" width="342" height="90" rx="16" fill="#FFFFFF" stroke="#D7D8D3" stroke-width="1.5"/>
+  <rect x="40" y="186" width="52" height="52" rx="12" fill="#E9E9E5"/><text x="66" y="219" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#41423F">⌘</text>
+  <text x="108" y="198" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#292A28">12 computers free</text>
+  <text x="108" y="223" font-family="Arial,sans-serif" font-size="13" fill="#777873">Open today · 08:00–20:00</text>
+  <text x="24" y="304" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#41423F">DATE</text>
+  <rect x="24" y="317" width="342" height="54" rx="12" fill="#FFFFFF" stroke="#D7D8D3" stroke-width="1.5"/>
+  <text x="44" y="351" font-family="Arial,sans-serif" font-size="15" fill="#292A28">Tuesday, 13 May 2026</text><text x="344" y="351" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#555652">⌄</text>
+  <text x="24" y="410" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#41423F">START TIME</text>
+  <rect x="24" y="423" width="158" height="54" rx="12" fill="#FFFFFF" stroke="#D7D8D3" stroke-width="1.5"/>
+  <text x="44" y="457" font-family="Arial,sans-serif" font-size="15" fill="#292A28">10:00</text><text x="160" y="457" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#555652">⌄</text>
+  <text x="208" y="410" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#41423F">DURATION</text>
+  <rect x="208" y="423" width="158" height="54" rx="12" fill="#FFFFFF" stroke="#D7D8D3" stroke-width="1.5"/>
+  <text x="228" y="457" font-family="Arial,sans-serif" font-size="15" fill="#292A28">2 hours</text><text x="344" y="457" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#555652">⌄</text>
+  <text x="24" y="516" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#41423F">PREFERRED COMPUTER (OPTIONAL)</text>
+  <rect x="24" y="529" width="342" height="54" rx="12" fill="#FFFFFF" stroke="#D7D8D3" stroke-width="1.5"/>
+  <text x="44" y="563" font-family="Arial,sans-serif" font-size="15" fill="#8A8B86">Any available computer</text><text x="344" y="563" text-anchor="end" font-family="Arial,sans-serif" font-size="17" fill="#555652">⌄</text>
+  <rect x="24" y="610" width="342" height="64" rx="14" fill="#E8E8E4"/>
+  <text x="44" y="637" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#41423F">BOOKING SUMMARY</text>
+  <text x="44" y="658" font-family="Arial,sans-serif" font-size="14" fill="#555652">Tue, 13 May  ·  10:00–12:00  ·  2 hours</text>
+  <rect x="24" y="700" width="342" height="58" rx="14" fill="#292A28"/>
+  <text x="195" y="736" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Confirm booking  →</text>
+  <text x="195" y="798" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#777873">Free to reserve · Cancel anytime</text>
+</svg>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1D2B4B">
+  <title>Reserve a seat | UDOM SDC Campus Labs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="UDOM Software Development Club home">UDOM <span>/ SDC</span></a>
+    <nav class="header-nav" aria-label="Main navigation"><a href="dashboard.html">Dashboard</a><a class="btn btn-outline btn-small" href="index.html">Sign out</a></nav>
+  </header>
+
+  <main class="action-main">
+    <a class="back-link" href="dashboard.html"><span aria-hidden="true">←</span> Back to labs</a>
+    <section class="action-heading" aria-labelledby="page-title"><p class="eyebrow">MAIN LIBRARY</p><h1 id="page-title">Reserve a seat</h1><p class="muted">Computer Lab 2 · Main Library</p></section>
+
+    <div class="action-layout">
+      <div class="action-content">
+        <article class="availability-card card">
+          <div class="lab-icon" aria-hidden="true">⌘</div><div><h2>12 computers free</h2><p class="muted">Open today · 08:00–20:00</p></div><span class="availability-tag">Available</span>
+        </article>
+        <form class="reservation-form card" action="dashboard.html" method="get">
+          <div class="form-heading"><h2>Booking details</h2><p class="muted">Choose a time that works for you.</p></div>
+          <label for="date">Date</label><input id="date" name="date" type="date" value="2026-05-13" required>
+          <div class="form-row">
+            <div class="field-group"><label for="start-time">Start time</label><select id="start-time" name="start-time"><option>10:00</option><option>12:00</option><option>14:00</option><option>16:00</option></select></div>
+            <div class="field-group"><label for="duration">Duration</label><select id="duration" name="duration"><option>2 hours</option><option>1 hour</option><option>3 hours</option><option>4 hours</option></select></div>
+          </div>
+          <label for="computer">Preferred computer <span class="optional">(optional)</span></label><select id="computer" name="computer"><option value="any">Any available computer</option><option>Computer 01</option><option>Computer 02</option><option>Computer 03</option></select>
+          <label for="notes">Notes <span class="optional">(optional)</span></label><textarea id="notes" name="notes" rows="3" placeholder="Any setup or accessibility needs?"></textarea>
+          <aside class="summary-card" aria-label="Booking summary"><p class="eyebrow">BOOKING SUMMARY</p><p><strong>Wed, 13 May</strong><span>10:00–12:00 · 2 hours</span></p></aside>
+          <button class="btn btn-primary btn-full" type="submit">Confirm booking <span aria-hidden="true">→</span></button>
+          <p class="fine-print">Free to reserve · Cancel anytime</p>
+        </form>
+      </div>
+      <aside class="help-card card"><p class="eyebrow">BEFORE YOU BOOK</p><h2>Plan your study time</h2><p class="muted">Your reservation is held for the selected time. Please arrive promptly and bring your student ID.</p><a class="text-link" href="dashboard.html">See other available labs <span aria-hidden="true">→</span></a></aside>
+    </div>
+  </main>
+
+  <footer class="site-footer"><span>UDOM Software Development Club</span><span><a href="dashboard.html">Back to dashboard</a></span></footer>
+</body>
+</html>
