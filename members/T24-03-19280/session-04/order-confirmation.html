@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,44 +9,57 @@
 </head>
 <body>
 
-    <div class="container confirmation-container">
-        <div class="header">
-            <img src="food-point.png" alt="Food">
+    <main class="container confirmation-container">
+
+        <header class="header">
+            <img src="food-point.png" alt="Food Point Logo">
             <h2>Food Point & Delivery</h2>
-        </div>
+        </header>
 
-        <p class="success-text">
-            you're order for <strong>wali nyama</strong> has been received successfully
-        </p>
+        <section>
+            <p class="success-text">
+                Your order for <strong>wali nyama</strong>
+                has been received successfully.
+            </p>
 
+            <img src="accept.png" alt="Success" class="tick-icon">
+        </section>
 
-        <img src="accept.png" alt="Success" class="tick-icon">
+        <section>
+            <h3 class="summary-title">Order Summary</h3>
 
-        <p class="summary-title">Order Summary</p>
-        
-        <div class="summary-box">
-            <div class="summary-row">
-                <span>Food</span>
-                <span>wali nyama</span>
+            <div class="summary-box">
+                <div class="summary-row">
+                    <span>Food</span>
+                    <span>wali nyama</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Quantity</span>
+                    <span>1</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Room</span>
+                    <span>3A-F22</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Status</span>
+                    <span class="status-green">Received</span>
+                </div>
             </div>
-            <div class="summary-row">
-                <span>Quantity</span>
-                <span>1</span>
-            </div>
-            <div class="summary-row">
-                <span>Room</span>
-                <span>3A-F22</span>
-            </div>
-            <div class="summary-row">
-                <span>Status</span>
-                <span class="status-green">Received</span>
-            </div>
-        </div>
+        </section>
 
-        <a href="dashboard.html" class="btn back-btn">Back to Dashboard</a>
+        <a href="dashboard.html" class="btn back-btn">
+            Back to Dashboard
+        </a>
 
-        <div class="footer-text">Our ambition is to serve you</div>
-    </div>
+        <footer class="footer-text">
+            Our ambition is to serve you
+        </footer>
+
+    </main>
 
 </body>
 </html>
