@@ -1,12 +1,12 @@
 body {
     margin: 0;
-    min-height: 50vh;
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
     background-color: white;
     font-family: Arial, sans-serif;
-    min-width: 768px;
+    width: 100%;
     display: flex;
     flex-direction: column;
     gap: 0px;
@@ -14,8 +14,8 @@ body {
 }
 
 #login {
-    width: 380px;
-    max-width: 90%;
+    width: 360px;
+    max-width: 100%;
     padding: 20px;
     background-color: white;
     border-radius: 5px;
@@ -24,14 +24,12 @@ body {
      display: flex;
     flex-direction: column;
     gap: 5px;
+    min-height: 640px;
+    
 }
 input{
     padding: 10px;
     margin-top: 0;
-}
-h2{
-    margin-top: 0px;
-    font-size: small;
 }
 h1{
     margin-bottom: 0px;
@@ -41,6 +39,7 @@ label {
     display: block;
     margin-bottom: 0px;
     margin-right: auto;
+    
 }
 
 body {
@@ -48,33 +47,40 @@ body {
     padding: 20px;
     background-color: #f1f3f6;
     font-family: Arial, sans-serif;
+    min-height: 100vh;
+    
 }
-.card,.card1 {
-    width: 450px;
+.card1{
+    width: 360px;
+    min-height: 640px;
     max-width: 90%;
-    margin: 30px auto;
+    margin: 0 auto;
     padding: 25px;
     background-color: white;
-    border-radius: 8px;
+    border-radius: 15px;
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    height: auto;
+    overflow: hidden;
+
 }
 
-.card h1 {
+.card1 h1 {
     text-align: center;
-    color: #1D2B4B;
+    color: orange;
     margin-bottom: 25px;
+
 }
-.card label {
+.card1 label {
     display: block;
     margin-bottom: 5px;
     font-weight: bold;
     color: #333;
 }
 
-.card input,
-.card select,
 .card1 input,
-.card1 select{
+.card1 select
+{
+    padding: 20px;
     display: block;
     width: 100%;
     padding: 10px;
@@ -82,18 +88,16 @@ body {
     border: 1px solid #ccc;
     border-radius: 5px;
     box-sizing: border-box;
-}
-h2{
-    font-size: larger;
+    gap: 10px;
 }
 footer{
     font-family: sans-serif;
-    font-size: larger;
-    margin-bottom: auto;
+    font-size: small;
+    margin-bottom: 20px;
+    color: orange;
 }
 
 .login-btn,
-.logout,
 .submit,
 .approve{
     background-color: navy;
@@ -102,6 +106,51 @@ footer{
     padding: 12px 25px;
     border-radius: 2px;
     text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    text-align: center;
+}
+main{
+    display: flex;
+    flex-direction: column;
+
+}
+.logout{
+background-color: navy;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 2px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.approve1{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width: 360px;
+    min-height: 640px;
+    max-width: 90%;
+    padding-left: 20px;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 2px;
+    background-color: navy;
+    text-decoration: none;
+    margin-bottom: 20px;
+    color: orange;
+    text-align: center;
+    padding: 12px 25px;
+   box-sizing: border-box;
+    
+
 }
 
 
