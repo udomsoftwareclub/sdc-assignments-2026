@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In | UDOM HostelNet Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-title">UDOM HostelNet Tracker</a>
+    </div>
+  </header>
+
+  <main class="container centered-view">
+    <section class="card auth-card" aria-labelledby="login-heading">
+      <h1 id="login-heading">Student &amp; ICT Sign In</h1>
+      <p class="subtitle">Check live hostel Wi-Fi status and report network outages.</p>
+
+      <form action="dashboard.html" method="get">
+        <div class="form-group">
+          <label for="reg-number">Registration Number</label>
+          <input type="text" id="reg-number" name="reg_number" placeholder="e.g., T24-03-23894" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>UDOM HostelNet Tracker &bull; T24-03-23894</p>
+  </footer>
+</body>
+</html>

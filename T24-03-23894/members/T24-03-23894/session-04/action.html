@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report Wi-Fi Issue | UDOM HostelNet Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="dashboard.html" class="btn btn-secondary btn-sm">&larr; Back</a>
+      <span class="brand-title">Report Wi-Fi Issue</span>
+    </div>
+  </header>
+
+  <main class="container centered-view">
+    <section class="card form-card" aria-labelledby="report-heading">
+      <h1 id="report-heading">Submit Outage Report</h1>
+      <p class="subtitle">Provide block and floor details so ICT technicians can isolate the access point.</p>
+
+      <form action="dashboard.html" method="get">
+        <div class="form-group">
+          <label for="hostel-block">Hostel &amp; Block</label>
+          <select id="hostel-block" name="hostel_block" required>
+            <option value="">Select your hostel block</option>
+            <option value="cive-b">CIVE - Block B</option>
+            <option value="social-4">Social Sciences - Block 4</option>
+            <option value="coed-a">CoED - Block A</option>
+            <option value="humanities-2">Humanities - Block 2</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="router-location">Floor / Router Location</label>
+          <input type="text" id="router-location" name="router_location" placeholder="e.g., 2nd Floor East Corridor" required>
+        </div>
+
+        <div class="form-group">
+          <label for="issue-type">Issue Type</label>
+          <select id="issue-type" name="issue_type" required>
+            <option value="">Select connectivity problem</option>
+            <option value="no-internet">Connected, No Internet Access</option>
+            <option value="dead-signal">SSID Missing / Dead Signal</option>
+            <option value="high-latency">Extremely Slow Speeds / Drops</option>
+            <option value="auth-error">Portal Authentication Failure</option>
+          </select>
+        </div>
+
+        <div class="button-row">
+          <a href="dashboard.html" class="btn btn-secondary">Cancel</a>
+          <button type="submit" class="btn btn-primary">Submit Report</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>UDOM HostelNet Tracker &bull; T24-03-23894</p>
+  </footer>
+</body>
+</html>

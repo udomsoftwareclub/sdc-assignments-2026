@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | UDOM HostelNet Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="dashboard.html" class="brand-title">UDOM HostelNet Tracker</a>
+      <nav aria-label="Primary Navigation">
+        <a href="index.html" class="btn btn-secondary btn-sm">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="dashboard-top">
+      <div>
+        <h1>Hostel Wi-Fi Live Status</h1>
+        <p class="subtitle" style="margin-bottom: 0;">Real-time access point health across UDOM residential blocks.</p>
+      </div>
+      <a href="action.html" class="btn btn-primary">+ Report Wi-Fi Issue</a>
+    </div>
+
+    <section class="status-grid" aria-label="Hostel Connectivity Status">
+      <article class="status-card">
+        <h2>CIVE Block B</h2>
+        <span class="badge badge-online">ONLINE (Strong)</span>
+        <p class="meta-text">Gateway reachable &bull; 98% uptime &bull; Checked 2 mins ago</p>
+      </article>
+
+      <article class="status-card">
+        <h2>Social Sciences Block 4</h2>
+        <span class="badge badge-down">DOWN (No Internet)</span>
+        <p class="meta-text">Packet loss 100% &bull; Ticket #UD-104 assigned to ICT</p>
+      </article>
+
+      <article class="status-card">
+        <h2>CoED Block A</h2>
+        <span class="badge badge-slow">SLOW (High Latency)</span>
+        <p class="meta-text">High congestion on 2nd Floor AP &bull; 410ms ping</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>UDOM HostelNet Tracker &bull; T24-03-23894</p>
+  </footer>
+</body>
+</html>
