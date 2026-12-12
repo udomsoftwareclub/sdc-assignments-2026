@@ -1,40 +1,62 @@
 # Lecture Venue Finder
 
-## Problem
+Lecture Venue Finder is a student-facing web prototype for locating available lecture rooms at the University of Dodoma. It helps students check room availability, capacity, location, and facilities before choosing a venue for individual or group study.
 
-Students at the University of Dodoma face difficulties identifying available lecture rooms for private studies and group discussions. Currently, they depend on physically checking rooms or looking for booking notices displayed by security guards. This process wastes time and can lead to room-use conflicts when a room is occupied but has no visible booking notice.
+## Project goals
 
-# Target users
+- Reduce the time students spend looking for an available room.
+- Present room availability in a clear, consistent format.
+- Help students choose rooms based on location and capacity.
+- Establish a simple workflow for security staff to keep room status current.
 
-- UDOM Students: Students looking for available lecture rooms for individual studies and group discussions.
-- Student Group Representatives: Students responsible for organizing group discussions and finding suitable venues.
-- Security Guards: Personnel responsible for monitoring room occupancy and updating room availability information.
+## Target users
 
-## User stories
+- **Students:** Find suitable rooms for private study or group discussions.
+- **Student group representatives:** Compare room locations and capacities.
+- **Security guards:** Maintain accurate occupancy information.
 
-- As a student, I want to view available lecture rooms so that I can find a suitable place to study.
-- As a student, I want to search for rooms by building so that I can find a convenient location.
-- As a student, I want to view room occupancy status so that I can avoid conflicts with other room users.
-- As a student, I want to view room capacity so that I can select a room suitable for my group.
-- As a security guard, I want to update room occupancy and availability information so that students can access accurate room status.
+## Main user journeys
 
-## User flow
+### Student
 
-### Student flow
+1. Open the application and log in.
+2. Search for rooms by building or block.
+3. Review availability, capacity, and location.
+4. Open a room's details page.
+5. Choose a suitable room.
 
-1. Open the Lecture Venue Finder website.
-2. Log in to the website.
-3. Access the student dashboard.
-4. Search for available rooms by building.
-5. View room details, including location, capacity and occupancy status.
-6. Select a suitable available room.
+### Security guard
 
-### Security guard flow
+1. Open the application and log in.
+2. Open the room management dashboard.
+3. Verify a room's actual occupancy.
+4. Update and save the room status.
 
-1. Open the Lecture Venue Finder website.
-2. Log in using security guard credentials.
-3. Access the room management dashboard.
-4. Select a lecture room.
-5. Verify its actual occupancy status.
-6. Update the room status.
-7. Save the changes.
+## Prototype pages
+
+| Page | Purpose |
+| --- | --- |
+| `../session-04/index.html` | Login page |
+| `../session-04/dashboard.html` | Room search and availability overview |
+| `../session-04/action.html` | Selected room details |
+
+The prototype is intentionally static. Authentication, room search filtering, booking, and live status updates require a backend and database.
+
+## Design and implementation
+
+- Semantic HTML5 structure.
+- Shared CSS for consistent styling.
+- Responsive layout for mobile and desktop screens.
+- Clear status labels for available, occupied, and unverified rooms.
+- Accessible form labels, navigation, and keyboard focus states.
+
+## How to run
+
+Open `../session-04/index.html` in a browser. The login form navigates to the dashboard, and the dashboard links to the room details page.
+
+## Project files
+
+- `../session-01/brief.md` — project brief and requirements.
+- `README.md` — project overview and user journeys.
+- `../session-03/` — Figma reference and exported interface previews.
+- `../session-04/` — current HTML and CSS prototype.

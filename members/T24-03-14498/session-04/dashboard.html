@@ -1,87 +1,100 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Search lecture rooms and review their current availability at the University of Dodoma.">
     <title>Dashboard | Lecture Venue Finder</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <header class="header">
-        <div>
-            <h2>UNIVERSITY OF DODOMA</h2>
-            <p>Lecture Venue Finder</p>
+        <div class="brand">
+            <p class="brand-name">University of Dodoma</p>
+            <p class="brand-subtitle">Lecture Venue Finder</p>
         </div>
 
-        <nav class="navigation">
-            <a href="dashboard.html">Dashboard</a>
+        <nav class="navigation" aria-label="Main navigation">
+            <a href="dashboard.html" aria-current="page">Dashboard</a>
             <a href="index.html">Logout</a>
         </nav>
     </header>
 
     <main class="container">
-
-        <section class="welcome">
-            <h1>Welcome, Student</h1>
+        <section class="welcome" aria-labelledby="welcome-title">
+            <p class="eyebrow">Student dashboard</p>
+            <h1 id="welcome-title">Find a lecture venue</h1>
             <p>College of Informatics and Virtual Education (CIVE)</p>
         </section>
 
-        <section class="search-section">
+        <section class="search-section" aria-labelledby="search-title">
+            <h2 id="search-title" class="visually-hidden">Search venues</h2>
             <form action="dashboard.html" method="get">
-                <label for="search">Search Venues</label>
-                <input type="search" id="search" name="building"
-                    placeholder="Search by building or block...">
-                <button type="submit" class="btn">Search</button>
+                <label for="building">Search by building or block</label>
+                <div class="search-controls">
+                    <input
+                        type="search"
+                        id="building"
+                        name="building"
+                        placeholder="Example: LRB"
+                    >
+                    <button type="submit" class="btn">Search</button>
+                </div>
             </form>
         </section>
 
-        <section class="venues">
-            <h2>Available Venues</h2>
+        <section class="venues" aria-labelledby="venues-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Room overview</p>
+                    <h2 id="venues-title">Lecture venues</h2>
+                </div>
+                <p>Statuses are updated by campus security.</p>
+            </div>
 
             <div class="venue-list">
-
                 <article class="card">
-                    <h3>LRB : 105</h3>
-                    <p>CS - 3 | 11:00 - 13:30</p>
-
+                    <div>
+                        <p class="card-label">Lecture room</p>
+                        <h3>LRB 105</h3>
+                    </div>
+                    <p>CS-3 · 11:00–13:30</p>
                     <div class="venue-status">
                         <span class="status occupied">Occupied</span>
-                        <span>Session</span>
+                        <span>Session in progress</span>
                     </div>
                 </article>
 
-                <article class="card">
-                    <h3>LRB : 106</h3>
-                    <p>Free</p>
-
+                <article class="card card-highlight">
+                    <div>
+                        <p class="card-label">Lecture room</p>
+                        <h3>LRB 106</h3>
+                    </div>
+                    <p>Available for study or group discussion</p>
                     <div class="venue-status">
                         <span class="status available">Available</span>
-                        <span>Free</span>
+                        <span>Capacity: 700</span>
                     </div>
-
-                    <a href="action.html" class="btn">View Details</a>
+                    <a href="action.html" class="btn">View room details</a>
                 </article>
 
                 <article class="card">
-                    <h3>LRB : 107</h3>
-                    <p>Status verification pending</p>
-
+                    <div>
+                        <p class="card-label">Lecture room</p>
+                        <h3>LRB 107</h3>
+                    </div>
+                    <p>Status verification is pending</p>
                     <div class="venue-status">
                         <span class="status unknown">Unknown</span>
-                        <span>Verify first</span>
+                        <span>Verify before use</span>
                     </div>
                 </article>
-
             </div>
         </section>
-
     </main>
 
     <footer class="footer">
         <p>Room status is managed and updated by campus security.</p>
     </footer>
-
 </body>
 </html>
