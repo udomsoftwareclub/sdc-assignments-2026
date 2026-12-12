@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOMNET-ACTION</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+    
+                   <a href="index.html" class="brand">Dorm<span>Net</span></a>
+                   <a href="dashboard.html" class="back-button"> Back</a>
+       </header>
+    <main class="purchase-container">
+        <article class="form-card">
+            <div>
+             
+             <h2>Connect to Dorm Wi-Fi</h2> <br> <br>
+             <p>Complete your details below to activate internet access.</p>
+            </div>
+            
+        </article> <br><br>
+    
+        
+        <form action="#"  id="action-form">
+            <div class="form-group">
+                <label for="router-name">Router/Hotspot Name</label> <br><br>
+                <input type="text" id="router-name" name="router-name" readonly required>
+                <small class="error-msg" id="router-name"></small>
+            </div>
+
+             <div class="form-group">
+          <label for="package">Choose Internet Bundle</label>
+          <select id="package" name="package" required>
+            <option value="">Select a bundle...</option>
+            <option value="2hr">2 Hours Unlimited — 500 TZS</option>
+            <option value="6hr">6 Hours Unlimited — 1,000 TZS</option>
+            <option value="24hr">24 Hours Unlimited — 1,500 TZS</option>
+            <option value="5gb">5 GB Study Pack — 2,000 TZS</option>
+          </select>
+          <small class="error-msg" id="package-error"></small>
+        </div>
+
+         <div class="form-group">
+          <label for="pay-phone">Mobile Money Number</label>
+          <input type="tel" id="pay-phone" name="pay-phone" placeholder="e.g., 0712345678" required>
+          <small class="error-msg" id="pay-phone-error"></small>
+        </div>
+
+        <div class="button-group">
+          <button type="submit" class="pay-button">Pay &amp; Connect</button>
+          <a href="dashboard.html" class="cancel-button">Cancel</a>
+        </div>
+        </form>
+    </main>
+</body>
+</html>
