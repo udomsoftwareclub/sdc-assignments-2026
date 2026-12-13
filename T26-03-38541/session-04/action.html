@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify Payment | University Campus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="panel">
+    <h1>Verify payments</h1>
+    <div class="form-fields">
+      <label for="semester">Select payments</label>
+      <select id="semester" name="semester">
+        <option value="" selected disabled>Choose semester</option>
+        <option>2026/2027 - Semester 1</option>
+        <option>2026/2027 - Semester 2</option>
+      </select>
+
+      <label for="control-number">Control number</label>
+      <input id="control-number" name="control-number" placeholder="e.g. 9987675463434">
+
+      <label for="amount">Amount paid</label>
+      <input id="amount" name="amount" type="number" min="1" placeholder="e.g. 800,000">
+
+      <label class="upload-box" for="receipt">
+        <span class="upload-title">Upload bank slip / receipt</span>
+        <span>PDF or image</span>
+      </label>
+      <input class="file-input" id="receipt" name="receipt" type="file" accept=".pdf,.jpg,.jpeg,.png">
+
+      <a class="button button-dark" href="dashboard.html">Submit for verification</a>
+      <a class="button button-light" href="dashboard.html">Cancel</a>
+    </div>
+    <nav class="page-links" aria-label="Pages">
+      <a href="index.html">Login</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </main>
+</body>
+</html>
