@@ -21,7 +21,6 @@
 </head>
 <body>
 
-  <!-- Top Navigation Header -->
   <header class="header">
     <div class="container header-inner">
       <div class="brand">
@@ -39,7 +38,7 @@
           <i class="fa-solid fa-table-columns"></i>
           <span>Dashboard</span>
         </a>
-        <a href="index.html" class="nav-link logout">
+        <a href="../Session-04/login.html" class="nav-link logout">
           <i class="fa-solid fa-right-from-bracket"></i>
           <span>Logout</span>
         </a>
@@ -47,11 +46,9 @@
     </div>
   </header>
 
-  <!-- Main Centered Room Details Card -->
   <main class="action-container">
     <div class="room-card">
 
-      <!-- Dark Slate Card Header -->
       <section class="room-heading">
         <div class="heading-top">
           <span class="college-tag">
@@ -59,16 +56,15 @@
             College of Informatics and Virtual Education (CIVE)
           </span>
           <div class="room-status">
-            <span class="status available">
+            <span class="status available" id="room-status">
               <i class="fa-solid fa-circle-check"></i>
               STATUS: AVAILABLE
             </span>
           </div>
         </div>
-        <h1>LRB: 106</h1>
+        <h1 id="room-name">Room Details</h1>
       </section>
 
-      <!-- White Details Body -->
       <div class="card-body">
         <section class="room-details">
           <article class="details-card">
@@ -78,7 +74,7 @@
               </div>
               <div>
                 <span class="detail-label">BUILDING</span>
-                <p>LRB 1st FLOOR</p>
+                <p id="room-building">Loading</p>
               </div>
             </div>
 
@@ -88,7 +84,7 @@
               </div>
               <div>
                 <span class="detail-label">CAPACITY</span>
-                <p>700 seats</p>
+                <p id="room-capacity">Loading</p>
               </div>
             </div>
 
@@ -98,7 +94,7 @@
               </div>
               <div>
                 <span class="detail-label">FACILITIES</span>
-                <p>Projector, whiteboard</p>
+                <p id="room-facilities">Loading</p>
               </div>
             </div>
 
@@ -108,7 +104,7 @@
               </div>
               <div>
                 <span class="detail-label">CURRENT USE</span>
-                <p>Free</p>
+                <p id="room-use">Loading</p>
               </div>
             </div>
           </article>
@@ -135,13 +131,12 @@
     </div>
   </main>
 
-  <!-- Bottom Page Footer -->
   <footer class="footer">
     <div class="container footer-inner">
       <p><strong>UDOM</strong> <span>/ University of Dodoma | CIVE</span></p>
       <p>Lecture Venue Finder</p>
     </div>
   </footer>
-
+    <script src="app.js"></script>
 </body>
 </html>

@@ -18,14 +18,13 @@
     crossorigin="anonymous"
     referrerpolicy="no-referrer"
   />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="../Session-05/style.css" />
+  <script src="../Session-05/app.js" defer></script>
 </head>
 <body>
 
-  <!-- Main Centered Login Card -->
   <main class="page-wrapper">
     <section class="login-card">
-      <!-- Top Dark Slate Header -->
       <header class="card-header">
         <div class="header-content">
           <div class="brand-row">
@@ -40,7 +39,6 @@
         </div>
       </header>
 
-      <!-- White Form Body -->
       <div class="card-body">
         <h2 class="form-heading">Log in</h2>
 
@@ -69,12 +67,7 @@
                 placeholder="Enter password"
                 required
               />
-              <button
-                type="button"
-                class="toggle-password"
-                aria-label="Toggle password visibility"
-                onclick="const p = document.getElementById('password'); const icon = this.querySelector('i'); if (p.type === 'password') { p.type = 'text'; icon.classList.replace('fa-eye', 'fa-eye-slash'); } else { p.type = 'password'; icon.classList.replace('fa-eye-slash', 'fa-eye'); }"
-              >
+              <button type="button" class="toggle-password" aria-label="Toggle password visibility">
                 <i class="fa-regular fa-eye"></i>
               </button>
             </div>
@@ -89,7 +82,6 @@
     </section>
   </main>
 
-  <!-- Bottom Page Footer -->
   <footer class="page-footer">
     <div class="footer-left">
       <strong>UDOM</strong> <span>/ University of Dodoma</span>

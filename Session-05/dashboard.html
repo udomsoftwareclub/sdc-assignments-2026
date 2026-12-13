@@ -21,7 +21,6 @@
 </head>
 <body>
 
-  <!-- Top Navigation Bar -->
   <nav class="navbar">
     <div class="container nav-container">
       <a href="#" class="brand">
@@ -40,7 +39,7 @@
       </div>
 
       <div class="nav-actions">
-        <a href="login.html" class="btn-primary">
+        <a href="../Session-04/login.html" class="btn-primary">
           <span>Log In</span>
           <i class="fa-solid fa-arrow-right"></i>
         </a>
@@ -48,7 +47,6 @@
     </div>
   </nav>
 
-  <!-- Hero Section -->
   <header class="hero">
     <div class="container hero-grid">
       <div class="hero-content">
@@ -70,7 +68,6 @@
         </div>
       </div>
 
-      <!-- Live Room Status Preview Card -->
       <div class="hero-preview">
         <div class="preview-card">
           <div class="preview-header">
@@ -82,50 +79,8 @@
             <p>Showing real-time status verified by campus security</p>
           </div>
 
-          <div class="preview-body">
-            <!-- Room Item 1 -->
-            <div class="room-row">
-              <div class="room-info">
-                <div class="room-icon free">
-                  <i class="fa-solid fa-door-open"></i>
-                </div>
-                <div>
-                  <h4>LR 104 — Block A</h4>
-                  <span><i class="fa-solid fa-users"></i> Capacity: 120 Seats</span>
-                </div>
-              </div>
-              <span class="status-badge available">Available</span>
-            </div>
-
-            <!-- Room Item 2 -->
-            <div class="room-row">
-              <div class="room-info">
-                <div class="room-icon occupied">
-                  <i class="fa-solid fa-door-closed"></i>
-                </div>
-                <div>
-                  <h4>LR 202 — Block B</h4>
-                  <span><i class="fa-solid fa-users"></i> Capacity: 80 Seats</span>
-                </div>
-              </div>
-              <span class="status-badge occupied">In Use</span>
-            </div>
-
-            <!-- Room Item 3 -->
-            <div class="room-row">
-              <div class="room-info">
-                <div class="room-icon free">
-                  <i class="fa-solid fa-door-open"></i>
-                </div>
-                <div>
-                  <h4>SR 05 — Seminar Wing</h4>
-                  <span><i class="fa-solid fa-users"></i> Capacity: 35 Seats</span>
-                </div>
-              </div>
-              <span class="status-badge available">Available</span>
-            </div>
-
-            <a href="login.html" class="preview-footer-link">
+          <div class="preview-body" id="room-preview">
+            <a href="../Session-04/login.html" class="preview-footer-link">
               <span>Log in to search all UDOM buildings</span>
               <i class="fa-solid fa-arrow-right"></i>
             </a>
@@ -137,7 +92,6 @@
 
   
  
-  <!-- How It Works (User Flows) -->
   <section id="workflow" class="section section-white">
     <div class="container">
       <div class="section-header">
@@ -147,7 +101,6 @@
       </div>
 
       <div class="flow-grid">
-        <!-- Student Flow -->
         <div class="flow-card">
           <div class="flow-header">
             <i class="fa-solid fa-graduation-cap"></i>
@@ -185,7 +138,6 @@
           </ol>
         </div>
 
-        <!-- Security Guard Flow -->
         <div class="flow-card">
           <div class="flow-header slate">
             <i class="fa-solid fa-user-shield"></i>
@@ -238,6 +190,6 @@
       </div>
     </div>
   </footer>
-
+    <script src="app.js"></script>
 </body>
 </html>

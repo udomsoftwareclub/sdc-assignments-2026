@@ -360,6 +360,11 @@ body {
   background-color: #ffedd5;
 }
 
+a.room-row {
+  text-decoration: none;
+  color: inherit;
+}
+
 /* Shared Section Styling */
 .section {
   padding: 72px 0;

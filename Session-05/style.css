@@ -178,6 +178,16 @@ body {
   color: #334155;
 }
 
+.input-error {
+  border-color: #dc2626 !important;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12) !important;
+}
+
+.form-error {
+  color: #b91c1c;
+  font-size: 11px;
+}
+
 /* Primary Orange Submit Button */
 .btn-submit {
   margin-top: 6px;

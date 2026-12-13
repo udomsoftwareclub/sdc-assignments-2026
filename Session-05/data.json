@@ -1,0 +1,152 @@
+[
+  {
+    "id": "lrb-106",
+    "name": "LRB 106",
+    "college": "College of Informatics and Virtual Education",
+    "building": "LRB 1st Floor",
+    "capacity": 700,
+    "facilities": "Projector, Whiteboard",
+    "status": "Available",
+    "currentUse": "Free"
+  },
+  {
+    "id": "lrb-104",
+    "name": "LR 104",
+    "college": "College of Informatics and Virtual Education",
+    "building": "LRB Ground Floor",
+    "capacity": 120,
+    "facilities": "Projector, Whiteboard",
+    "status": "Available",
+    "currentUse": "Free"
+  },
+  {
+    "id": "lrb-202",
+    "name": "LR 202",
+    "college": "College of Informatics and Virtual Education",
+    "building": "LRB 2nd Floor",
+    "capacity": 80,
+    "facilities": "Projector",
+    "status": "In Use",
+    "currentUse": "Lecture in progress"
+  },
+  {
+    "id": "sr-05",
+    "name": "SR 05",
+    "college": "College of Informatics and Virtual Education",
+    "building": "Seminar Wing",
+    "capacity": 35,
+    "facilities": "Projector, Video Conference",
+    "status": "Available",
+    "currentUse": "Free"
+  },
+  {
+    "id": "lrb-108",
+    "name": "LRB 108",
+    "college": "College of Informatics and Virtual Education",
+    "building": "LRB 1st Floor",
+    "capacity": 650,
+    "facilities": "Projector, Whiteboard, Public Address",
+    "status": "Available",
+    "currentUse": "Free"
+  },
+  {
+    "id": "lrb-210",
+    "name": "LRB 210",
+    "college": "College of Informatics and Virtual Education",
+    "building": "LRB 2nd Floor",
+    "capacity": 150,
+    "facilities": "Computers, Projector",
+    "status": "In Use",
+    "currentUse": "Computer lab practical"
+  },
+  {
+    "id": "cive-001",
+    "name": "CIVE 001",
+    "college": "College of Informatics and Virtual Education",
+    "building": "CIVE Block A",
+    "capacity": 90,
+    "facilities": "Projector, Whiteboard",
+    "status": "Available",
+    "currentUse": "Free"
+  },
+  {
+    "id": "cive-004",
+    "name": "CIVE 004",
+    "college": "College of Informatics and Virtual Education",
+    "building": "CIVE Block A",
+    "capacity": 75,
+    "facilities": "Smart Board",
+    "status": "Available",
+    "currentUse": "Free"
+  },
+  {
+    "id": "cive-102",
+    "name": "CIVE 102",
+    "college": "College of Informatics and Virtual Education",
+    "building": "CIVE Block B",
+    "capacity": 60,
+    "facilities": "Projector",
+    "status": "In Use",
+    "currentUse": "Tutorial session"
+  },
+  {
+    "id": "cive-201",
+    "name": "CIVE 201",
+    "college": "College of Informatics and Virtual Education",
+    "building": "CIVE Block B",
+    "capacity": 55,
+    "facilities": "Projector, Whiteboard",
+    "status": "Available",
+    "currentUse": "Free"
+  },
+  {
+    "id": "cnms-101",
+    "name": "CNMS 101",
+    "college": "College of Natural and Mathematical Sciences",
+    "building": "Science Block",
+    "capacity": 180,
+    "facilities": "Laboratory Equipment, Projector",
+    "status": "Available",
+    "currentUse": "Free"
+  },
+  {
+    "id": "cnms-205",
+    "name": "CNMS 205",
+    "college": "College of Natural and Mathematical Sciences",
+    "building": "Science Block",
+    "capacity": 100,
+    "facilities": "Projector, Whiteboard",
+    "status": "In Use",
+    "currentUse": "Lecture in progress"
+  },
+  {
+    "id": "cbe-003",
+    "name": "CBE 003",
+    "college": "College of Business and Economics",
+    "building": "CBE Building",
+    "capacity": 120,
+    "facilities": "Projector, Whiteboard",
+    "status": "Available",
+    "currentUse": "Free"
+  },
+  {
+    "id": "cbe-110",
+    "name": "CBE 110",
+    "college": "College of Business and Economics",
+    "building": "CBE Building",
+    "capacity": 95,
+    "facilities": "Smart Board",
+    "status": "In Use",
+    "currentUse": "Group presentation"
+  },
+  {
+    "id": "sr-12",
+    "name": "SR 12",
+    "college": "College of Informatics and Virtual Education",
+    "building": "Seminar Wing",
+    "capacity": 40,
+    "facilities": "Video Conference, Projector",
+    "status": "Available",
+    "currentUse": "Free"
+  }
+]
