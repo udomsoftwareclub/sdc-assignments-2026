@@ -1,0 +1,8 @@
+[
+  { "id": 1, "title": "Library, Floor 2", "location": "Main Library", "noise": "Quiet", "seats": 40 },
+  { "id": 2, "title": "Block B Lounge", "location": "Block B", "noise": "Moderate", "seats": 25 },
+  { "id": 3, "title": "CIVE Lab 3", "location": "CIVE Building", "noise": "Quiet", "seats": 30 },
+  { "id": 4, "title": "Under the Mango Tree", "location": "Near Hostel 5", "noise": "Busy", "seats": 12 },
+  { "id": 5, "title": "Lecture Hall 7 (evening)", "location": "Lecture Block", "noise": "Quiet", "seats": 120 },
+  { "id": 6, "title": "Student Centre Corner", "location": "Student Centre", "noise": "Busy", "seats": 18 }
+]

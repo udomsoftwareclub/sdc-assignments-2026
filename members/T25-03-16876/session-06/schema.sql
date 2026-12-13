@@ -1,0 +1,23 @@
+CREATE DATABASE IF NOT EXISTS study_space_finder
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE study_space_finder;
+
+CREATE TABLE IF NOT EXISTS users (
+  id            INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  name          VARCHAR(100) NOT NULL,
+  email         VARCHAR(150) NOT NULL UNIQUE,
+  password_hash VARCHAR(255) NOT NULL,
+  created_at    TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
+
+CREATE TABLE IF NOT EXISTS spaces (
+  id         INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  user_id    INT UNSIGNED NOT NULL,
+  title      VARCHAR(120) NOT NULL,
+  location   VARCHAR(120) NOT NULL,
+  noise      ENUM('Quiet','Moderate','Busy') NOT NULL DEFAULT 'Quiet',
+  seats      INT UNSIGNED NOT NULL DEFAULT 0,
+  photo      VARCHAR(64) NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_spaces_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB;

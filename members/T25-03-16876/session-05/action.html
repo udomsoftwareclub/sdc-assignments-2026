@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report a space</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><h1>Report a space</h1></header>
+  <main>
+    <form class="card" id="action-form" data-next="dashboard.html" novalidate>
+      <div class="field">
+        <label for="title">Place name</label>
+        <input id="title" name="title" type="text" required placeholder="e.g. Library, Floor 2">
+        <small class="error" hidden></small>
+      </div>
+      <div class="field">
+        <label for="location">Location</label>
+        <input id="location" name="location" type="text" required placeholder="e.g. Main Library">
+        <small class="error" hidden></small>
+      </div>
+      <div class="field">
+        <label for="noise">Status</label>
+        <select id="noise" name="noise" required>
+          <option value="">Choose...</option>
+          <option>Quiet</option>
+          <option>Moderate</option>
+          <option>Busy</option>
+        </select>
+        <small class="error" hidden></small>
+      </div>
+      <div class="row">
+        <a class="btn btn-secondary" href="dashboard.html">Cancel</a>
+        <button class="btn" type="submit">Submit</button>
+      </div>
+    </form>
+  </main>
+  <footer><p>UDOM-SDC</p></footer>
+</body>
+</html>
