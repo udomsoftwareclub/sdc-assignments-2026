@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "C++ Programming",
+    "category": "Programming",
+    "status": "In Progress"
+  },
+  {
+    "id": 2,
+    "title": "Web Development",
+    "category": "Technology",
+    "status": "Completed"
+  },
+  {
+    "id": 3,
+    "title": "Database Systems",
+    "category": "Computer Science",
+    "status": "Pending"
+  },
+  {
+    "id": 4,
+    "title": "JavaScript",
+    "category": "Programming",
+    "status": "In Progress"
+  },
+  {
+    "id": 5,
+    "title": "PHP Development",
+    "category": "Web Development",
+    "status": "Pending"
+  },
+  {
+    "id": 6,
+    "title": "Software Engineering",
+    "category": "University",
+    "status": "Completed"
+  }
+]
