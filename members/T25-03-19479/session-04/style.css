@@ -1,0 +1,334 @@
+/* index.html*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --navy :#1D2B4B;
+    --Orange:#E47D08;
+    --white:#FFFFFF;
+    --light:#F5F6F8;
+    --text:#252525;
+    --gray:#777777;
+    --border:#DDDDDD;
+
+}
+
+
+body {
+    background-color: var(--light);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    color: var(--text)
+}
+
+.site-header {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--white);
+    padding: 30px 35px 10px;
+    border-radius: 12px 12px 0 0;
+}
+.nav-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+}
+.nav-container h1 {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--navy);
+
+}
+.nav-tagline{
+    font-size: 12px;
+    color:var(--Orange);
+}
+
+.main-center {
+    width: 100%;
+    max-width: 420px;
+    
+}
+.form-card{
+    background-color: var(--white);
+    padding:  35px ;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+.welcome-card{
+    margin-bottom: 35px;
+}
+.welcome-card h1{
+    font-size: 30px;
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+.welcome-card p{
+    font-size: 14px;
+    color: var(--gray);
+    line-height: 1.6;
+}
+
+.form-parts{
+margin-bottom: 22px;
+}
+.form-parts label{
+    display: block;
+    font-size: 13px;
+    
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+.form-parts input,select{
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    font-size: 14px;
+    background-color: var(--light);
+}
+.btn-login{
+    width: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    border: none;
+    background-color: var(--navy);
+    color:var(--white);
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.helper{
+    font-size: 11px;
+    color: var(--gray);
+    margin-top: 15px;
+    text-align: center;
+}
+@media (min-width: 768px) {
+    body {
+        padding: 25px 15px;
+    }
+    .site-header {
+        padding: 25px 22px 10px;
+    }
+    .form-card {
+        padding: 25px 22px;
+    }
+    .welcome-card h1 {
+        font-size: 26px;
+    }
+}
+
+/* Dashboard Styles */
+
+.dashboard-container {
+    width: 100%;
+    max-width: 420px;
+    background: var(--white);
+    padding: 30px 20px;
+    border-radius: 5px;
+    min-height: 850px;
+    margin: auto;
+}
+.dashboard-header{
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 30px;
+}
+.logout{
+    color:var(--Orange);
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+.page-title{
+    font-size: 28px;
+    color: var(--navy);
+    margin-bottom: 25px;
+}
+.status-card{
+    background: color #fcebd7;
+    padding: 25px 18px;
+    border-radius: 22px;
+    margin-bottom: 45px;
+    border-left: 4px solid var(--Orange);
+}
+.small-title{
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: var(--navy);
+}
+.status-card h3{
+    font-size: 14px;
+    color:var(--navy);
+}
+.router-card{
+    background-color: var(--light);
+    padding: 20px 18px;
+    border-radius: 22px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.router-number{
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: var(--Orange);
+}
+.router-card h3{
+    font-size: 15px;
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+.signal{
+    font-size: 13px;
+    color:var(--gray);    
+    margin-bottom: 18px;
+}
+.buy-button{
+    width: 100%;
+    padding: 15px;
+    border-radius: 30px;
+    
+    background:var(--Orange);
+    color: var(--white);
+    font-size: 14px;
+    cursor: pointer;
+    
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+@media (min-width: 768px) {
+    body {
+        padding: 0px;
+    }
+    .dashboard-container {
+        min-height: 100vh;
+        border-radius: 0;
+    }
+    
+}
+
+/*action styles*/
+
+.purchase-container{
+    background: var(--white);
+    width:100%;
+    min-height: 850vh;
+    max-width: 420px;
+    margin: auto;
+    padding: 30px 22px;
+    border-radius: 5px;
+}
+.back-button{
+    color:var(--navy);
+    display: inline-block;
+    margin-bottom: 60px;
+    font-size: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.page-title{
+    font-size: 23px;
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+.router-info{
+    background:var(--Orange);
+    padding: 20px 15px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 45px;
+    color: var(--navy);
+}
+.choose-title{
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: var(--navy);
+}
+.package-card{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 23px 16px;
+    border-radius: 15px var(--border);
+    margin-bottom: 15px;
+    font-size: 13px;
+    
+}
+.package-card:input{
+    width: 20px;
+    height: 20px;
+    color:var(--Orange);
+}
+.package-card{
+    background-color: var(--gray);
+
+    border: 2px solid, var(--orange);
+}
+.mobile-money{
+    margin-top: 50px;
+}
+.mobile-money label{
+    display: block;
+    font-size: 12px;
+    margin-bottom: 12px;
+    font-weight: bold;
+    color: var(--navy);
+}
+.mobile-money input{
+    width: 100%;
+    padding: 19px 15px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    font-size: 12px;
+    background-color: var(--light);
+    outline: none;
+}
+.pay-button{
+    width: 100%;
+    padding: 19px;
+    border-radius: 30px;
+    border: none;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 13px;
+    font-weight: bold;
+     margin-top: 90px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.cancel-button{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color:var(--gray);
+    font-size: 12px;
+    margin-top: 25px;
+}
+@media (min-width: 768px){
+    body{
+        padding: 0px;
+    }       
+    .purchase-container{
+        min-height: 100vh;
+        border-radius: 0;
+    }
+}

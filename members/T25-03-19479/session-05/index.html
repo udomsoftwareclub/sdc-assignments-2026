@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DormNet - login in</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container">
+        <h1>DOMNET</h1>
+        <span class="nav-tagline">Affordable Wi-Fi in your dormitory block</span>
+       </nav>
+    </header>
+
+    <main class="container main-center">
+        <article class="card form-card">
+
+            <section class="welcome-card">
+                <h1>Welcome Back</h1>
+                <p>login to connect to your dorm Wi-Fi.</p>
+
+            </section>
+
+
+            <form id="login-form" novalidate class="stack-form">
+
+                <div class="form-parts">
+                    <label for ="email">Student Email</label>
+                    <input type="email" name="email" id="email" placeholder="e.g., jhacky@udom.ac.tz" required>
+                    <small class="error-msg" id="email-error"></small>
+
+                </div>
+
+                
+                <div class="form-parts">
+                    <label for ="password">Password</label>
+                    <input type="password" name="password" id="password" placeholder="At-least 6 characters" required>
+                    <small class="error-msg" id="password-error"></small>
+
+                </div>
+
+                <div class="form-parts">
+                    <label for="dormitory">Dormitory</label>
+                    <select id="dormitory" name="dormitory" required>
+                        <option value="">Select your dormitory block</option>
+                        <option value="block A">Block A</option>
+                        <option value="block B">Block B</option>    
+                        <option value="block C">Block C</option>
+                    </select>
+                    <small class="error-msg" id="dormitory-error"></small>
+
+                </div>
+
+                <button type="submit" class="btn btn-login">Login</button>
+                
+        
+            </form>
+        </article>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 DormNet . UDOM-SDC></p>
+    </footer>
+</body>
+</html>

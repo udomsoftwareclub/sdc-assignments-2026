@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Room 12 — Fiber Fast",
+    "block": "Block A",
+    "signal": "Strong Signal",
+    "speed": "Up to 20 Mbps",
+    "price": "500 TZS / 2 Hours"
+  },
+  {
+    "id": 2,
+    "title": "Warden Office 5G",
+    "block": "Block A",
+    "signal": "Medium Signal",
+    "speed": "Up to 15 Mbps",
+    "price": "1,000 TZS / 24 Hours"
+  },
+  {
+    "id": 3,
+    "title": "Room 04 — Study Net",
+    "block": "Block B",
+    "signal": "Strong Signal",
+    "speed": "Up to 10 Mbps",
+    "price": "300 TZS / 1 Hour"
+  },
+  {
+    "id": 4,
+    "title": "Block B Lounge Wi-Fi",
+    "block": "Block B",
+    "signal": "Strong Signal",
+    "speed": "Up to 25 Mbps",
+    "price": "1,500 TZS / 24 Hours"
+  },
+  {
+    "id": 5,
+    "title": "Room 21 — Night Owl",
+    "block": "Block C",
+    "signal": "Medium Signal",
+    "speed": "Up to 12 Mbps",
+    "price": "500 TZS / 3 Hours"
+  },
+  {
+    "id": 6,
+    "title": "Cafeteria Hotspot 5G",
+    "block": "Block C",
+    "signal": "Strong Signal",
+    "speed": "Up to 30 Mbps",
+    "price": "2,000 TZS / 5 GB"
+  }
+]

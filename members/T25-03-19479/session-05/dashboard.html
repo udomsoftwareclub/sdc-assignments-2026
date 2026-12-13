@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOMNET-Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+   
+    <header class="site-header">
+    
+                   <a href="index.html" class="brand">Dorm<span>Net</span></a>
+                   <a href="index.html" class="back-button">Logout</a>
+       </header>
+
+         <main class="dashboard-container">
+
+            <section class="router-section">
+                <h2>Available Wi-Fi Routers</h2>
+
+                <div class="search-bar-wrap">
+                    
+                    <input type="search" id="search-input" placeholder="Search by router name,block,or price..">
+                </div>
+
+                <div id="status-box" class="state-box" hidden>
+
+                    <p id="status-text"></p>
+                    <button type="button" id="retry-btn" class="btn btn" hidden>Try Again</button>
+                </div>
+
+                <div id="routers-grid" class="card-row"></div>
+            </section>
+         </main>
+
+
+         <footer class="site-footer">
+            <p>&copy; 2026 DormNet . UDOM-SDC </p>
+         </footer>
+        </body>
+</html>
+
+
