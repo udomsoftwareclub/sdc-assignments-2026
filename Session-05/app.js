@@ -32,6 +32,64 @@ const renderPreview = (rooms) => {
   });
 };
 
+const renderRoomSearch = (rooms) => {
+  const searchInput = document.getElementById("room-search-input");
+  const results = document.getElementById("room-search-results");
+  const count = document.getElementById("room-search-count");
+  if (!searchInput || !results || !count) return;
+
+  const showResults = () => {
+    const query = searchInput.value.trim().toLowerCase();
+    const filteredRooms = rooms.filter((room) =>
+      [room.name, room.building, room.college, room.facilities, room.status, room.currentUse]
+        .join(" ")
+        .toLowerCase()
+        .includes(query)
+    );
+
+    count.textContent = `${filteredRooms.length} ${filteredRooms.length === 1 ? "room" : "rooms"} found`;
+    results.replaceChildren();
+
+    if (filteredRooms.length === 0) {
+      const emptyMessage = document.createElement("p");
+      emptyMessage.className = "room-search-empty";
+      emptyMessage.textContent = "No rooms match your search. Try another room name or building.";
+      results.append(emptyMessage);
+      return;
+    }
+
+    filteredRooms.forEach((room) => {
+      const available = room.status === "Available";
+      const card = document.createElement("a");
+      card.className = "room-search-card";
+      card.href = `action.html?id=${encodeURIComponent(room.id)}`;
+
+      const info = document.createElement("div");
+      info.className = "room-search-info";
+
+      const title = document.createElement("h3");
+      title.textContent = room.name;
+
+      const location = document.createElement("p");
+      location.textContent = `${room.building} · ${room.college}`;
+
+      const details = document.createElement("p");
+      details.textContent = `${room.capacity} seats · ${room.facilities}`;
+
+      const status = document.createElement("span");
+      status.className = `status-badge ${available ? "available" : "occupied"}`;
+      status.textContent = room.status;
+
+      info.append(title, location, details);
+      card.append(info, status);
+      results.append(card);
+    });
+  };
+
+  searchInput.addEventListener("input", showResults);
+  showResults();
+};
+
 const renderRoomDetails = (rooms) => {
   const roomName = document.getElementById("room-name");
   if (!roomName) return;
@@ -113,6 +171,7 @@ if (document.getElementById("room-preview") || document.getElementById("room-nam
   loadRooms()
     .then((rooms) => {
       renderPreview(rooms);
+      renderRoomSearch(rooms);
       renderRoomDetails(rooms);
     })
     .catch(() => {
