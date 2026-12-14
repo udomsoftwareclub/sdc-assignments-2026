@@ -1,0 +1,102 @@
+@import url("../Session-05/landing.css");
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 20px auto;
+  padding: 18px 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.profile-summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.profile-avatar {
+  width: 58px;
+  height: 58px;
+  flex: 0 0 58px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #f1f5f9;
+}
+
+.profile-avatar-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  font-size: 20px;
+}
+
+.profile-summary h2 {
+  color: #0f172a;
+  font-size: 16px;
+}
+
+.profile-summary p {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.profile-upload-form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.profile-upload-form label {
+  color: #334155;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.profile-upload-form input[type="file"] {
+  max-width: 260px;
+  color: #475569;
+  font-size: 12px;
+}
+
+.profile-upload-form .btn-primary {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.profile-message {
+  margin-top: 5px;
+  font-size: 12px;
+}
+
+.profile-message.success {
+  color: #15803d;
+}
+
+.profile-message.error,
+.profile-client-error {
+  color: #b91c1c;
+}
+
+.profile-client-error {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 12px;
+}
+
+.profile-client-error:empty {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .profile-section {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
