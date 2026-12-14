@@ -1,0 +1,34 @@
+{
+    "meals": [
+        {
+            "id": 1,
+            "name": "Chips Mayai",
+            "price": 3000
+        },
+        {
+            "id": 2,
+            "name": "Ugali Samaki",
+            "price": 2000
+        },
+        {
+            "id": 3,
+            "name": "Wali Nyama",
+            "price": 2500
+        },
+        {
+            "id": 4,
+            "name": "Pilau kuku",
+            "price": 3500
+        },
+        {
+            "id": 5,
+            "name": "Supu Chapati",
+            "price": 1800
+        },
+        {
+            "id": 6,
+            "name": "Ugali Maharage",
+            "price": 1200
+        }
+    ]
+}

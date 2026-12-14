@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Food Point</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <main class="container dashboard-container">
+
+        <header class="header">
+            <img src="assets/food-point.png" alt="Food Point Logo">
+            <h2>Food Point & Delivery</h2>
+        </header>
+
+        <section>
+            <h3>What would you like to eat today?</h3>
+
+            <p class="dashboard-subtitle">
+                Choose your favourite meal from our menu.
+            </p>
+
+            <label for="mealSearch">Search for a meal</label>
+
+            <input
+                type="search" id="mealSearch"
+                placeholder="Search meals..." >
+
+            <p class="available-title">Available Meals</p>
+
+            <p id="loadingMessage">Loading meals...</p>
+
+            <p id="errorMessage" hidden>
+                Unable to load meals. Please try again.
+            </p>
+
+            <button type="button" id="retryButton" hidden>
+                Try Again
+            </button>
+
+            <p id="emptyMessage" hidden>
+                No meals found.
+            </p>
+
+            <div id="mealsContainer"></div>
+
+        </section>
+
+        <footer class="footer-text">
+            Our ambition is to serve you
+        </footer>
+
+    </main>
+
+</body>
+        <script src="app.js" defer></script>
+</html>
