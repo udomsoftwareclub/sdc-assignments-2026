@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Order - Food Point</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <main class="container confirmation-container">
+
+        <header class="header">
+            <img src="assets/food-point.png" alt="Food Point Logo">
+            <h2>Food Point & Delivery</h2>
+        </header>
+
+        <!-- Order Section -->
+        <section id="orderSection">
+
+            <h3>Complete Your Order</h3>
+
+            <p class="dashboard-subtitle">
+                Confirm your meal and provide your delivery details.
+            </p>
+
+            <div class="summary-box">
+                <div class="summary-row">
+                    <span>Selected Meal</span>
+                    <span id="selectedMeal">Loading...</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Price</span>
+                    <span id="selectedPrice">Loading...</span>
+                </div>
+            </div>
+
+            <form id="orderForm" novalidate>
+
+                <div class="form-group">
+                    <label for="quantity">Quantity</label>
+
+                    <input
+                        type="number"
+                        id="quantity"
+                        name="quantity"
+                        min="1"
+                        value="1"
+                        required
+                    >
+
+                    <small class="error-message" id="quantityError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="room">Delivery Room</label>
+
+                    <input
+                        type="text"
+                        id="room"
+                        name="room"
+                        placeholder="e.g. 3A-F22"
+                        required
+                    >
+
+                    <small class="error-message" id="roomError"></small>
+                </div>
+
+                <button type="submit" class="btn">
+                    Place Order
+                </button>
+
+            </form>
+
+        </section>
+
+        <section id="confirmationSection" hidden>
+
+            <img
+                src="assets/accept.png"
+                alt="Order successful"
+                class="tick-icon"
+            >
+
+            <h3 class="success-text">
+                Your order has been received successfully!
+            </h3>
+
+            <h3 class="summary-title">Order Summary</h3>
+
+            <div class="summary-box">
+
+                <div class="summary-row">
+                    <span>Food</span>
+                    <span id="confirmedMeal"></span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Quantity</span>
+                    <span id="confirmedQuantity"></span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Unit Price</span>
+                    <span id="confirmedPrice"></span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Total Price</span>
+                    <span id="confirmedTotal"></span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Room</span>
+                    <span id="confirmedRoom"></span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Status</span>
+                    <span class="status-green">Received</span>
+                </div>
+
+            </div>
+
+            <a href="dashboard.html" class="btn back-btn">
+                Back to Dashboard
+            </a>
+
+        </section>
+
+        <footer class="footer-text">
+            Our ambition is to serve you
+        </footer>
+
+    </main>
+
+</body>
+</html>
