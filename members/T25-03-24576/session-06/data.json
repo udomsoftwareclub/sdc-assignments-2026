@@ -1,0 +1,44 @@
+ [
+    {
+        "id": 1,
+        "icon": "🔐",
+        "name": "Cyber Security",
+        "description": "Learn, Protect, Innovate",
+        "members": 300
+    },
+    {
+        "id": 2,
+        "icon": "⚙",
+        "name": "Software Development",
+        "description": "Code, Build, Share",
+        "members": 250
+    },
+    {
+        "id": 3,
+        "icon": "💻",
+        "name": "Web Development",
+        "description": "Design and Build Websites",
+        "members": 150
+    },
+    {
+        "id": 4,
+        "icon": "🤖",
+        "name": "Artificial Intelligence",
+        "description": "Explore Intelligent Systems",
+        "members": 120
+    },
+    {
+        "id": 5,
+        "icon": "📊",
+        "name": "Data Science",
+        "description": "Analyze and Understand Data",
+        "members": 100
+    },
+    {
+        "id": 6,
+        "icon": "🌐",
+        "name": "Networking",
+        "description": "Connect and Communicate",
+        "members": 180
+    }
+]
