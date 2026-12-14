@@ -1,194 +1,197 @@
-  
-document.addEventListener("DOMContentLoaded", () => {
+ const MAX_FILE_BYTES = 2 * 1024 * 1024;
+const ALLOWED_TYPES = ["jpg", "jpeg", "png", "webp", "pdf"];
 
+function validEmail(email) {
+    return email.includes("@") && email.includes(".");
+}
 
-    const loginForm = document.getElementById("loginForm");
+function showErr(input, errEl, msg) {
+    if (!input || !errEl) return;
+    errEl.textContent = msg;
+    input.style.border = "2px solid red";
+}
 
-    if (loginForm) {
-        const email = document.getElementById("loginEmail");
-        const password = document.getElementById("loginPassword");
+function clearErr(input, errEl) {
+    if (!input || !errEl) return;
+    errEl.textContent = "";
+    input.style.border = "";
+}
 
-        const emailError = document.getElementById("emailerror");
-        const passwordError = document.getElementById("passworderror");
+const authForm = document.getElementById("authForm");
+const nameInput = document.getElementById("nameInput");
+const emailInput = document.getElementById("emailInput");
+const passwordInput = document.getElementById("passwordInput");
 
-        loginForm.addEventListener("submit", (e) => {
+const nameErr = document.getElementById("nameErr");
+const emailErr = document.getElementById("emailErr");
+const passwordErr = document.getElementById("passwordErr");
+
+if (authForm && emailInput && passwordInput) {
+    if (nameInput) {
+        nameInput.addEventListener("input", function() {
+            clearErr(nameInput, nameErr);
+        });
+    }
+
+    emailInput.addEventListener("input", function() {
+        clearErr(emailInput, emailErr);
+    });
+
+    passwordInput.addEventListener("input", function() {
+        clearErr(passwordInput, passwordErr);
+    });
+
+    authForm.addEventListener("submit", function(e) {
+        let ok = true;
+
+        if (nameInput && nameInput.value.trim() === "") {
+            showErr(nameInput, nameErr, "Full Name Required");
+            ok = false;
+        }
+
+        const emailVal = emailInput.value.trim();
+        if (emailVal === "") {
+            showErr(emailInput, emailErr, "Email Required");
+            ok = false;
+        } else if (!validEmail(emailVal)) {
+            showErr(emailInput, emailErr, "Enter Valid Email");
+            ok = false;
+        }
+
+        const passVal = passwordInput.value;
+        if (passVal === "") {
+            showErr(passwordInput, passwordErr, "Password Required");
+            ok = false;
+        } else if (passVal.length < 6) {
+            showErr(passwordInput, passwordErr, "Password Must be atleast 6 Characters");
+            ok = false;
+        }
+
+        if (!ok) {
             e.preventDefault();
+        }
+    });
+}
 
-            let valid = true;
+const clubForm = document.getElementById("clubForm");
+const clubNameInput = document.getElementById("clubNameInput");
+const clubDescInput = document.getElementById("clubDescInput");
+const clubMembersInput = document.getElementById("clubMembersInput");
+const attachmentInput = document.getElementById("attachmentInput");
 
-            emailError.textContent = "";
-            passwordError.textContent = "";
+const clubNameErr = document.getElementById("clubNameErr");
+const clubDescErr = document.getElementById("clubDescErr");
+const clubMembersErr = document.getElementById("clubMembersErr");
+const fileErr = document.getElementById("fileErr");
 
-            email.classList.remove("form-border");
-            password.classList.remove("form-border");
+function validateFile(fileInput) {
+    if (!fileInput || !fileInput.files || fileInput.files.length === 0) {
+        clearErr(fileInput, fileErr);
+        return true;
+    }
 
-            if (email.value.trim() === "") {
-                emailError.textContent = "Email is required";
-                email.classList.add("form-border");
-                valid = false;
-            } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
-                emailError.textContent = "Enter a valid email address";
-                email.classList.add("form-border");
-                valid = false;
-            }
+    const file = fileInput.files[0];
+    const parts = file.name.split(".");
+    const ext = parts.length > 1 ? parts.pop().toLowerCase() : "";
 
-            if (password.value.trim() === "") {
-                passwordError.textContent = "Password is required";
-                password.classList.add("form-border");
-                valid = false;
-            } else if (password.value.length < 6) {
-                passwordError.textContent = "Password must be at least 6 characters";
-                password.classList.add("form-border");
-                valid = false;
-            }
+    if (file.size > MAX_FILE_BYTES) {
+        showErr(fileInput, fileErr, "File must be 2 MB or less");
+        return false;
+    }
 
-            if (valid) {
-                loginForm.submit();
-            }
-        });
+    if (!ALLOWED_TYPES.includes(ext)) {
+        showErr(fileInput, fileErr, "Only JPG, PNG, WEBP, or PDF allowed");
+        return false;
+    }
 
-        email.addEventListener("input", () => {
-            emailError.textContent = "";
-            email.classList.remove("form-border");
-        });
+    clearErr(fileInput, fileErr);
+    return true;
+}
 
-        password.addEventListener("input", () => {
-            passwordError.textContent = "";
-            password.classList.remove("form-border");
+if (clubForm && clubNameInput && clubDescInput) {
+    clubNameInput.addEventListener("input", function() {
+        clearErr(clubNameInput, clubNameErr);
+    });
+
+    clubDescInput.addEventListener("input", function() {
+        clearErr(clubDescInput, clubDescErr);
+    });
+
+    if (clubMembersInput) {
+        clubMembersInput.addEventListener("input", function() {
+            clearErr(clubMembersInput, clubMembersErr);
         });
     }
 
-    const actionForm = document.getElementById("actionForm");
+    if (attachmentInput) {
+        attachmentInput.addEventListener("change", function() {
+            validateFile(attachmentInput);
+        });
+    }
 
-    if (actionForm) {
-        const title = document.getElementById("actionTitle");
-        const venue = document.getElementById("actionVenue");
+    clubForm.addEventListener("submit", function(e) {
+        let ok = true;
 
-        const titleError = document.getElementById("titleerror");
-        const venueError = document.getElementById("venueerror");
+        if (clubNameInput.value.trim() === "") {
+            showErr(clubNameInput, clubNameErr, "Club Name Required");
+            ok = false;
+        }
 
-        actionForm.addEventListener("submit", (e) => {
+        if (clubDescInput.value.trim() === "") {
+            showErr(clubDescInput, clubDescErr, "Description Required");
+            ok = false;
+        }
+
+        if (clubMembersInput) {
+            const members = Number(clubMembersInput.value);
+            if (!members || members < 1) {
+                showErr(clubMembersInput, clubMembersErr, "Members must be at least 1");
+                ok = false;
+            }
+        }
+
+        if (attachmentInput && !validateFile(attachmentInput)) {
+            ok = false;
+        }
+
+        if (!ok) {
             e.preventDefault();
+        }
+    });
+}
 
-            let valid = true;
+const searchInput = document.getElementById("searchInput");
 
-            titleError.textContent = "";
-            venueError.textContent = "";
+if (searchInput) {
+    searchInput.addEventListener("input", function() {
+        const q = searchInput.value.trim().toLowerCase();
+        const cards = document.querySelectorAll(".club-card");
+        let visibleCount = 0;
 
-            title.classList.remove("form-border");
-            venue.classList.remove("form-border");
-
-            if (title.value.trim() === "") {
-                titleError.textContent = "Club name is required";
-                title.classList.add("form-border");
-                valid = false;
-            }
-
-            if (venue.value.trim() === "") {
-                venueError.textContent = "Description is required";
-                venue.classList.add("form-border");
-                valid = false;
-            }
-
-            if (valid) {
-                actionForm.submit();
+        cards.forEach(function(card) {
+            const content = card.textContent.toLowerCase();
+            const match = q === "" || content.includes(q);
+            card.style.display = match ? "" : "none";
+            if (match) {
+                visibleCount++;
             }
         });
 
-        title.addEventListener("input", () => {
-            titleError.textContent = "";
-            title.classList.remove("form-border");
-        });
-
-        venue.addEventListener("input", () => {
-            venueError.textContent = "";
-            venue.classList.remove("form-border");
-        });
-    }
-
-
-    const clubList = document.getElementById("clubList");
-    const status = document.getElementById("status");
-    const retryButton = document.getElementById("retryButton");
-    const searchInput = document.getElementById("searchInput");
-
-    if (clubList && status && retryButton) {
-
-        let allClubs = [];
-
-        function renderClubs(clubs) {
-            clubList.replaceChildren();
-
-            if (clubs.length === 0) {
-                status.textContent = "No clubs found.";
-                return;
-            }
-
-            status.textContent = "";
-
-            clubs.forEach((club) => {
-                const card = document.createElement("div");
-                card.className = "club-card";
-
-                const icon = document.createElement("span");
-                icon.textContent = club.icon;
-
-                const name = document.createElement("h3");
-                name.textContent = club.name;
-
-                const description = document.createElement("p");
-                description.textContent = club.description;
-
-                const members = document.createElement("p");
-                members.textContent = club.members + " Members";
-
-                const link = document.createElement("a");
-                link.textContent = "View Club";
-                link.href = "action.php";
-
-                card.append(icon, name, description, members, link);
-                clubList.appendChild(card);
-            });
-        }
-
-        async function loadClubs() {
-            status.textContent = "Loading clubs...";
-            retryButton.hidden = true;
-            clubList.replaceChildren();
-
-            try {
-                const response = await fetch("data.json");
-
-                if (!response.ok) {
-                    throw new Error("Failed to load clubs");
-                }
-
-                allClubs = await response.json();
-
-                renderClubs(allClubs);
-
-            } catch (error) {
-                status.textContent = "Unable to load clubs. Please try again.";
-                retryButton.hidden = false;
+        let searchMsg = document.getElementById("searchEmptyMsg");
+        if (!searchMsg) {
+            searchMsg = document.createElement("p");
+            searchMsg.id = "searchEmptyMsg";
+            searchMsg.className = "status-text";
+            const listContainer = document.querySelector(".available-clubs");
+            if (listContainer) {
+                listContainer.appendChild(searchMsg);
             }
         }
 
-        if (searchInput) {
-            searchInput.addEventListener("input", () => {
-                const searchValue = searchInput.value.toLowerCase().trim();
-
-                const filteredClubs = allClubs.filter((club) =>
-                    club.name.toLowerCase().includes(searchValue) ||
-                    club.description.toLowerCase().includes(searchValue)
-                );
-
-                renderClubs(filteredClubs);
-            });
+        if (cards.length > 0 && visibleCount === 0) {
+            searchMsg.textContent = "No matching clubs for \"" + searchInput.value.trim() + "\".";
+        } else {
+            searchMsg.textContent = "";
         }
-
-        retryButton.addEventListener("click", loadClubs);
-
-        loadClubs();
-    }
-
-});
+    });
+}

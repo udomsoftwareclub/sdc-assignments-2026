@@ -1,22 +1,25 @@
-CREATE DATABASE clubhub;
-
+ CREATE DATABASE IF NOT EXISTS clubhub
+   
 USE clubhub;
 
-CREATE TABLE users (
+CREATE TABLE IF NOT EXISTS users (
     id INT AUTO_INCREMENT PRIMARY KEY,
     name VARCHAR(100) NOT NULL,
-    email VARCHAR(100) NOT NULL UNIQUE,
+    email VARCHAR(150) NOT NULL UNIQUE,
     password_hash VARCHAR(255) NOT NULL,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-CREATE TABLE clubs (
+CREATE TABLE IF NOT EXISTS clubs (
     id INT AUTO_INCREMENT PRIMARY KEY,
     user_id INT NOT NULL,
-    name VARCHAR(100) NOT NULL,
-    description TEXT,
-    members INT DEFAULT 0,
+    icon VARCHAR(10) NOT NULL DEFAULT '🔐',
+    name VARCHAR(120) NOT NULL,
+    description VARCHAR(255) NOT NULL,
+    members INT NOT NULL DEFAULT 1,
+    attachment VARCHAR(255) DEFAULT NULL,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-
-    FOREIGN KEY (user_id) REFERENCES users(id)
+    CONSTRAINT fk_clubs_user
+        FOREIGN KEY (user_id) REFERENCES users(id)
+        ON DELETE CASCADE
 );
